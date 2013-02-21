@@ -1,1 +1,22 @@
 Welcome to the noderea wiki!
+
+[RoadMap]
+
+## ChangeLog
+
+### 0.3
+
+* Listen to port 8000
+* add static webapp example in /public
+* add webapp install detection in /public/index.html
+
+### 0.2
+
+* rename to noderea
+* support webapp and appcache MIME type
+* integrate bower
+
+### 0.1
+
+* init version
+* support static and dynamic web app development
