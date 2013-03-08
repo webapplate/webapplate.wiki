@@ -1,8 +1,9 @@
 # Short term
 
-* integrate grunt.js 
+* integrate grunt.js
 * add grunt.js task to output minified static js, css, html
 * add grunt.js task to generate appcache list
+* (?) add grunt.js task to move bower package into public/lib folder
 
 # Mid term
 
