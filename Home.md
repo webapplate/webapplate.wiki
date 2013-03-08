@@ -1,6 +1,6 @@
 Welcome to the noderea wiki!
 
-[RoadMap]
+[[RoadMap]]
 
 ## ChangeLog
 
