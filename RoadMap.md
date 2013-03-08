@@ -16,6 +16,7 @@
    * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
  * document
    * guide to upload webapp to Heroku, Appfog, or github page
+ * powerful build script refer to https://github.com/h5bp/ant-build-script
 
 # Long term
 
