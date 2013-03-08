@@ -2,11 +2,16 @@
 
  * integrate grunt.js to provide build script
  * add grunt.js task to output performance-compatible minified static files
-   * js
-   * css
-   * html
- * add grunt.js task to validate js, css, html, manifest.webapp
- * add grunt.js task to generate appcache list
+   * js - contrib-uglify, minified
+   * css - contrib-cssmin
+   * html - contrib-htmlmin
+   * (?) img - contrib-imagemin, imgmin 
+ * add grunt.js task to validate
+   * js - contrib-jshint, jslint, jsvalidate, jshint, linter
+   * css - contrib-csslint
+   * html - html
+   * manifest.webapp
+ * add grunt.js task to generate appcache list - manifest
  * (?) add grunt.js task to move bower package into public/lib folder
 
 # Mid term
