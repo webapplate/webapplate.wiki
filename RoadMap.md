@@ -1,13 +1,14 @@
-# Near term
-* .webapp template
-* index page template with .webapp install script
-* generate appcache
+# Short term
+
+* integrate grunt.js 
+* add grunt.js task to output minified static js, css, html
+* add grunt.js task to generate appcache list
 
 # Mid term
 
-* integrate testing framework like mocha and doctest.js
 * template for easy use with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
 * guide to upload webapp to Heroku, Appfog, or github page
 * document
+* add grunt.js task to output minified template
 
 # Long term
