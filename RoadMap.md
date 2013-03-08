@@ -1,7 +1,7 @@
 # Short term
 
  * integrate grunt.js to provide build script
- * add grunt.js task to output minified static files
+ * add grunt.js task to output performance-compatible minified static files
    * js
    * css
    * html
@@ -12,7 +12,8 @@
 
  * provide template by grunt.js
    * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
-
+ * support chrome app and ios app
+   * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
  * document
    * guide to upload webapp to Heroku, Appfog, or github page
 
