@@ -5,6 +5,7 @@
    * js
    * css
    * html
+ * add grunt.js task to validate js, css, html, manifest.webapp
  * add grunt.js task to generate appcache list
  * (?) add grunt.js task to move bower package into public/lib folder
 
