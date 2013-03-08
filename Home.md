@@ -7,8 +7,8 @@ Welcome to the noderea wiki!
 ### 0.3
 
 * Listen to port 8000
-* add static webapp example in /public
-* add webapp install detection in /public/index.html
+* add static webapp template in /public
+* add webapp install detection script in /public/index.html
 
 ### 0.2
 
