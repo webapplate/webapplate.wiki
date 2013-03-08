@@ -4,7 +4,7 @@ Welcome to the noderea wiki!
 
 ## ChangeLog
 
-### 0.3
+### 0.3 , 2013/2
 
 * Listen to port 8000
 * add static webapp template in /public
