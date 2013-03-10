@@ -2,20 +2,33 @@ You can refter to [HTML5 mobile boilerplate] (https://github.com/h5bp/mobile-boi
 
 # The Markup
 
+## SEO
+
     <title></title>
     <meta name="description" content="">
 
 The meta tag with a name description is used in search engine results. They will be rendered as text to describe this page when the site is listed.
 
+## Mobile screen
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 
 This is more widely supported by modern smartphones, including but not limited to: iOS, Android, Palm Pre, Blackberry, Windows Phone 7.
+
+## IE compatible
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+Force IE run in latest mode.
+
+## Debugger
 
     <!-- Debugger - remove for production -->
     <script src="https://getfirebug.com/firebug-lite.js"></script>
 
 Firebug lite serves as the debugging tool that can be installed on any browser by including the script in a web page.
+
+## Google Analytics
 
     <script>
         var _gaq=[["_setAccount","UA-XXXXX-X"],["_trackPageview"]];
