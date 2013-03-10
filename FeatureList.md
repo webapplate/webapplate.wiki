@@ -1,0 +1,25 @@
+You can refter to [HTML5 mobile boilerplate] (https://github.com/h5bp/mobile-boilerplate/wiki) for more comprehensive mobile app support
+
+# The Markup
+
+    <title></title>
+    <meta name="description" content="">
+
+The meta tag with a name description is used in search engine results. They will be rendered as text to describe this page when the site is listed.
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+This is more widely supported by modern smartphones, including but not limited to: iOS, Android, Palm Pre, Blackberry, Windows Phone 7.
+
+    <!-- Debugger - remove for production -->
+    <script src="https://getfirebug.com/firebug-lite.js"></script>
+
+Firebug lite serves as the debugging tool that can be installed on any browser by including the script in a web page.
+
+    <script>
+        var _gaq=[["_setAccount","UA-XXXXX-X"],["_trackPageview"]];
+        (function(d,t){var g=d.createElement(t),s=d.getElementsByTagName(t)[0];g.async=1;
+        g.src=("https:"==location.protocol?"//ssl":"//www")+".google-analytics.com/ga.js";
+        s.parentNode.insertBefore(g,s)}(document,"script"));
+    </script>
