@@ -1,6 +1,7 @@
 # Short term
 
  * Learn from HTML5 boilerplate, contribute back to https://github.com/h5bp/mobile-boilerplate ?
+ * Learn from Firefox OS Boilerplate App https://github.com/robnyman/Firefox-OS-Boilerplate-App
 
 # Mid term
 
