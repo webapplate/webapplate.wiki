@@ -1,5 +1,10 @@
 # Short term
 
+ * Learn from HTML5 boilerplate
+
+# Mid term
+
+ * add grunt.js task to verify and export minified site folder
  * integrate grunt.js to provide build script
  * add grunt.js task to output performance-compatible minified static files
    * js - contrib-uglify, minified
@@ -13,9 +18,6 @@
    * manifest.webapp
  * add grunt.js task to generate appcache list - manifest
  * (?) add grunt.js task to move bower package into public/lib folder
-
-# Mid term
-
  * provide template by grunt.js
    * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
  * support chrome app and ios app
@@ -25,5 +27,3 @@
  * powerful build script refer to https://github.com/h5bp/ant-build-script
 
 # Long term
-
- * add grunt.js task to output minified template
