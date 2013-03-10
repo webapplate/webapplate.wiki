@@ -1,6 +1,6 @@
 # Short term
 
- * Learn from HTML5 boilerplate
+ * Learn from HTML5 boilerplate, contribute back to https://github.com/h5bp/mobile-boilerplate ?
 
 # Mid term
 
