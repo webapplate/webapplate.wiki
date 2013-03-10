@@ -36,3 +36,5 @@ Firebug lite serves as the debugging tool that can be installed on any browser b
         g.src=("https:"==location.protocol?"//ssl":"//www")+".google-analytics.com/ga.js";
         s.parentNode.insertBefore(g,s)}(document,"script"));
     </script>
+
+Add Google Analytics tracking code into your web page
