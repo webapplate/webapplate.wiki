@@ -48,8 +48,8 @@ You can convert a favicon.ico by http://www.favicon.cc
 
 You can link ico somewhere.
 
-    <link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" />
     <link rel="icon" href="/public/favicon.ico"  type="image/x-icon" />
+    <!--[if IE]><link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" /><![endif]-->
 
 ## apple-touch-icon-precomposed.png
 
