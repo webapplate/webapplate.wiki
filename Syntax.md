@@ -48,8 +48,8 @@ You can convert a favicon.ico by http://www.favicon.cc
 
 You can link ico somewhere.
 
-    <link rel="shortcut icon" href="favicon.ico"  type="image/x-icon" />
-    <link rel="icon" href="favicon.ico"  type="image/x-icon" />
+    <link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" />
+    <link rel="icon" href="/public/favicon.ico"  type="image/x-icon" />
 
 ## apple-touch-icon-precomposed.png
 
@@ -57,11 +57,11 @@ Android and iOS device use this image as desktop bookmark.
 
 You can link to the icon from the header of your website, which allows you to custom name the icon image, as well as put it in in any directory you like.
 
-    <link rel="apple-touch-icon-precomposed" href="/icons/buildinternet_iphone.png" /> 
+    <link rel="apple-touch-icon-precomposed" href="/public/apple-touch-icon-precomposed.png" /> 
 
 serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
 
 
-     <link rel="apple-touch-icon" href="/icons/buildinternet_iphone.png" />  
+     <link rel="apple-touch-icon" href="/public/apple-touch-icon-precomposed.png" />  
 
 with this link iPhone will add glossy effect on these icon and show on screen.
