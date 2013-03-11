@@ -38,3 +38,14 @@ Firebug lite serves as the debugging tool that can be installed on any browser b
     </script>
 
 Add Google Analytics tracking code into your web page
+
+# The resource
+
+favicon.ico
+
+Browser always fetch 16x16 favicon.ico.
+You can convert a favicon.ico by http://www.favicon.cc
+
+apple-touch-icon-precomposed.png
+
+serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
