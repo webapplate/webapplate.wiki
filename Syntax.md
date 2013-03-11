@@ -48,4 +48,6 @@ You can convert a favicon.ico by http://www.favicon.cc
 
 ## apple-touch-icon-precomposed.png
 
+    <link rel="apple-touch-icon-precomposed" href="/icons/buildinternet_iphone.png" /> 
+
 serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
