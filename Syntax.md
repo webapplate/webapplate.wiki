@@ -46,7 +46,14 @@ Add Google Analytics tracking code into your web page
 Browser always fetch 16x16 favicon.ico.
 You can convert a favicon.ico by http://www.favicon.cc
 
+You can link ico somewhere.
+
+    <link rel="shortcut icon" href="favicon.ico"  type="image/x-icon" />
+    <link rel="icon" href="favicon.ico"  type="image/x-icon" />
+
 ## apple-touch-icon-precomposed.png
+
+Android and iOS device use this image as desktop bookmark.
 
 You can link to the icon from the header of your website, which allows you to custom name the icon image, as well as put it in in any directory you like.
 
