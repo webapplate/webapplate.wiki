@@ -1,9 +1,17 @@
 Welcome to the noderea wiki!
 
 * [[RoadMap]]
-* Page Build-in [[Syntax]]
+* HTML/JS/CSS Page Build-in [[Syntax]]
 
 ## ChangeLog
+
+### 0.4 , 2013/3
+
+* support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
+* support favicon and iOS/Android Homescreen Bookmark icon
+
+Server
+* add default gzip compression support
 
 ### 0.3 , 2013/2
 
