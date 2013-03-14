@@ -1,7 +1,9 @@
 # Short term
 
- * Learn from HTML5 boilerplate, contribute back to https://github.com/h5bp/mobile-boilerplate ?
+ * Learn from HTML5 boilerplate https://github.com/h5bp/mobile-boilerplate
  * Learn from Firefox OS Boilerplate App https://github.com/robnyman/Firefox-OS-Boilerplate-App
+ * add grunt.js task to generate appcache list - manifest
+ * (?) add grunt.js task to move bower package into public/lib folder
 
 # Mid term
 
@@ -17,8 +19,6 @@
    * css - contrib-csslint
    * html - html
    * manifest.webapp
- * add grunt.js task to generate appcache list - manifest
- * (?) add grunt.js task to move bower package into public/lib folder
  * provide template by grunt.js
    * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
  * support chrome app and ios app
