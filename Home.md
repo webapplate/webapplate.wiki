@@ -7,11 +7,19 @@ Welcome to the noderea wiki!
 
 ### 0.4 , 2013/3
 
+Offline Support
 * support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
-* support favicon and iOS/Android Homescreen Bookmark icon
+* support default manifest.appcache template
+* patch grunt-manifest to support cachePrefix
 
-Server
-* add default gzip compression support
+Server Enhancement
+* get Grade 'A' in yslow performance mesurement
+  * with default gzip compression support
+  * with expire header support
+
+Other boilerplate enhancements
+* support favicon and iOS/Android Homescreen Bookmark icon
+* step bower and font-awesome back from default until have more graceful integration.
 
 ### 0.3 , 2013/2
 
