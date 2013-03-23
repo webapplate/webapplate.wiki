@@ -11,6 +11,7 @@ Offline Support
 * support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
 * support default manifest.appcache template
 * patch grunt-manifest to support cachePrefix
+* separate app_installer.js script for mozApp (Firefox App) install detection
 
 Server Enhancement
 * get Grade 'A' in yslow performance mesurement
