@@ -36,5 +36,5 @@ Welcome to suggest features that help webapp developers.
 # Land Features
 
  * integrate grunt.js to provide build script (0.4)
+ * add grunt.js task to generate appcache list - manifest (0.4)
  * Learn from HTML5 boilerplate https://github.com/h5bp/mobile-boilerplate (0.4)
- * add grunt.js task to generate appcache list - manifest
