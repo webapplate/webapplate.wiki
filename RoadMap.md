@@ -1,30 +1,40 @@
+Monitored features that want to be land into nodera:
+Welcome to suggest features that help webapp developers.
+
 # Short term
 
- * Learn from HTML5 boilerplate https://github.com/h5bp/mobile-boilerplate
  * Learn from Firefox OS Boilerplate App https://github.com/robnyman/Firefox-OS-Boilerplate-App
- * add grunt.js task to generate appcache list - manifest
- * (?) add grunt.js task to move bower package into public/lib folder
+ * document
+   * guide to upload webapp to Heroku, Appfog, or github page
 
 # Mid term
 
- * add grunt.js task to verify and export minified site folder
- * integrate grunt.js to provide build script
- * add grunt.js task to output performance-compatible minified static files
-   * js - contrib-uglify, minified
-   * css - contrib-cssmin
-   * html - contrib-htmlmin
-   * (?) img - contrib-imagemin, imgmin 
- * add grunt.js task to validate
+ * provide template by grunt.js
+   * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
+
+ * add grunt.js task to verify and export minified site folder, to optimize performance
+   * htmlmin https://npmjs.org/package/grunt-contrib-htmlmin
+   * cssmin https://npmjs.org/package/grunt-contrib-cssmin
+   * uglify https://npmjs.org/package/grunt-contrib-uglify , minified
+   * zip public/ as packaged app https://npmjs.org/package/grunt-contrib-compress
+
+ * add grunt.js task to validate works
    * js - contrib-jshint, jslint, jsvalidate, jshint, linter
    * css - contrib-csslint
    * html - html
    * manifest.webapp
- * provide template by grunt.js
-   * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
+
+ * (?) add grunt.js task to move bower package into public/lib folder
+ 
+# Long term
+
+ * support chrome webapp https://developers.google.com/chrome/apps/docs/developers_guide
  * support chrome app and ios app
    * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
- * document
-   * guide to upload webapp to Heroku, Appfog, or github page
  * powerful build script refer to https://github.com/h5bp/ant-build-script
 
-# Long term
+# Land Features
+
+ * integrate grunt.js to provide build script (0.4)
+ * Learn from HTML5 boilerplate https://github.com/h5bp/mobile-boilerplate (0.4)
+ * add grunt.js task to generate appcache list - manifest
