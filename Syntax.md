@@ -65,3 +65,12 @@ serve a 57x57 png will let Android and iOS device have nice looking bookmark of 
      <link rel="apple-touch-icon" href="/public/apple-touch-icon-precomposed.png" />  
 
 with this link iPhone will add glossy effect on these icon and show on screen.
+
+
+# The manifest
+
+Currently webapp Manifest is only supported from firefox https://developer.mozilla.org/en-US/docs/Apps/Manifest
+
+# The GruntFile
+
+GruntFile.js current used for appcache generator. You can refer the syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
