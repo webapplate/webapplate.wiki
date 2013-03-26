@@ -1,7 +1,6 @@
-Welcome to the noderea wiki!
 
 * [[RoadMap]]
-* HTML/JS/CSS Page Build-in [[Syntax]]
+* Build-in Template [[Syntax]]
 
 ## ChangeLog
 
