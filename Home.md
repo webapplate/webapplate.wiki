@@ -7,8 +7,6 @@ Welcome to the noderea wiki!
 
 ### 0.4 , 2013/3
 
-* rename to webapplate
-
 Offline Support
 * support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
 * support default manifest.appcache template
@@ -21,8 +19,10 @@ Server Enhancement
   * with expire header support
 
 Other boilerplate enhancements
+* rename to webapplate
 * support favicon and iOS/Android Homescreen Bookmark icon
 * step bower and font-awesome back from default until have more graceful integration.
+* support /index.html for development without server
 
 ### 0.3 , 2013/2
 
