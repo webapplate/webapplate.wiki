@@ -17,7 +17,7 @@ This is more widely supported by modern smartphones, including but not limited t
 
 ## IE compatible
 
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
 Force IE run in latest mode.
 
