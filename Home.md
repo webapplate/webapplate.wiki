@@ -7,6 +7,8 @@ Welcome to the noderea wiki!
 
 ### 0.4 , 2013/3
 
+* rename to webapplate
+
 Offline Support
 * support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
 * support default manifest.appcache template
