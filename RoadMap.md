@@ -35,7 +35,7 @@ Welcome to suggest features that help webapp developers.
 
  * powerful build script refer to https://github.com/h5bp/ant-build-script
 
-# Land Features
+# Landed Features
 
  * integrate grunt.js to provide build script (0.4)
  * add grunt.js task to generate appcache list - manifest (0.4)
