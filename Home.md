@@ -1,8 +1,11 @@
-
 * [[RoadMap]]
 * Build-in Template [[Syntax]]
 
 ## ChangeLog
+
+### 0.5 , 2013/3
+
+* change to fit gaia file structure
 
 ### 0.4 , 2013/3
 
