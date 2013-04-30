@@ -6,7 +6,7 @@
 ### 0.5 , 2013/4
 
 * change to fit gaia file structure
-* add mocha as test framework, with chai assertion
+* add [mocha](http://visionmedia.github.io/mocha/) as test framework, with [chai](http://chaijs.com/) assertion
 
 ### 0.4 , 2013/3
 
