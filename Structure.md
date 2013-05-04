@@ -13,6 +13,7 @@ The structure:
      │   ├── index.html
      │   └── main.html
      ├── package.json
+     └── public
 
 ## app.js
 
