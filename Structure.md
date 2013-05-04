@@ -1,23 +1,25 @@
 # The structure
 
     webapplate /
-     ├── index.html
-     ├── package.json
      ├── app.js
      ├── views
      │   ├── index.html
      │   └── main.html
-     ├── public
-     │   ├── index.html
-     │   └── carrier_power_off.png
+     ├── package.json
      ├── Gruntfile.js
      └── component.json
-
-# package.json
+     │
+     ├── index.html
+     └── public
+         ├── index.html
+         ├── manifest.webapp 
+         ├── js 
+         ├── style
+         └── test
 
 # Server side support
 
-### app.js
+## app.js
 
 The server script written by node.js and express, which provide grade 'A' speed web server configuration in [yslow](http://developer.yahoo.com/yslow/) measurement.
 
@@ -33,17 +35,42 @@ browse
 
 will bring you to /index.html
 
-# index.html
-
-Use the Django-like template [swig](http://paularmstrong.github.com/swig) syntax to render templates from /views folder. You can change the template support in app.js
+app.js also define the controller of server side web pages.
 
 ## /view
 
 Server side templates are defined here.
 
-# index.html
+Default templates use the Django-like template [swig](http://paularmstrong.github.com/swig) syntax. You can change the template support in app.js.
 
-# /public: Static web support
+### index.html
+
+It inherit template from main.html.
+The default setting will redirect page to /public/index.html. Comment the 'meta' tag can stop the redirection.
+
+### main.html
+
+define basic syntax of dynamic page.
+
+## package.json
+
+## Gruntfile.js
+
+GruntFile.js current used for appcache generator. You can refer the syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
+
+## components.json
+
+[bower](http://sindresorhus.com/bower-components/) use components.json to manage Javascript libraries.
+
+To manage libraries, config component.json and run
+
+    $ bower install
+
+bower will fetch proper libraries to components/ folder, which will be hosted as /public/lib folder.
+
+# Static web support
+
+## /public
 
 ### favicon.ico
 
@@ -55,7 +82,7 @@ You can link ico somewhere.
     <link rel="icon" href="/public/favicon.ico"  type="image/x-icon" />
     <!--[if IE]><link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" /><![endif]-->
 
-## apple-touch-icon-precomposed.png
+### apple-touch-icon-precomposed.png
 
 Android and iOS device use this image as desktop bookmark.
 
@@ -71,10 +98,7 @@ serve a 57x57 png will let Android and iOS device have nice looking bookmark of 
 with this link iPhone will add glossy effect on these icon and show on screen.
 
 
-# The manifest
+## The manifest
 
 Currently webapp Manifest is only supported from firefox https://developer.mozilla.org/en-US/docs/Apps/Manifest
 
-# The GruntFile
-
-GruntFile.js current used for appcache generator. You can refer the syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
