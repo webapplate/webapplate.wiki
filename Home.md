@@ -3,7 +3,7 @@
 
 ## ChangeLog
 
-### 0.5 , 2013/4
+### 0.5 , 2013/5
 
 * change to fit gaia file structure
 * add [mocha](http://visionmedia.github.io/mocha/) as test framework, with [chai](http://chaijs.com/guide/styles/) assertion and [sinon](http://sinonjs.org/docs/) for spies, stubs and mocks.
