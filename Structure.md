@@ -2,6 +2,9 @@
 
 Webapplate denotes "webapp template". Provide 'holographic' templates that suit for both offline and server hosting webapp development. Webapplate also contains some help tools that save your time.
 
+# 1. Dynamic webapp (Server-side) support
+
+
 The structure:
 
     webapplate /
@@ -10,33 +13,6 @@ The structure:
      │   ├── index.html
      │   └── main.html
      ├── package.json
-     │
-     ├── Gruntfile.js
-     └── component.json
-     │
-     ├── index.html
-     └── public
-         ├── index.html
-         ├── manifest.webapp 
-         ├── manifest.appcache
-         ├── js 
-         │   ├── app_installer.js
-         │   └── custom.js
-         ├── style
-         │   ├── main.css
-         │   ├── custom.css
-         │   ├── images
-         │   └── icons
-         │       ├── favicon.ico
-         │       ├── icon128.png
-         │       └── apple-touch-icon-precomposed.png
-         └── test
-             ├── index.html
-             ├── integration
-             ├── unit
-             └── vendor
-
-# 1. Dynamic webapp (Server-side) support
 
 ## app.js
 
@@ -83,6 +59,13 @@ To fetch dependent packages, enter the webapplate folder and run
 
 You can ignore help tools. But they are useful and save your time.
 
+
+The structure:
+
+    webapplate /
+     ├── Gruntfile.js
+     └── component.json
+
 ## Gruntfile.js
 
 Currently Gruntfile has client-side test and appcache support. You can run tasks and define the rule to generate appcache here.
@@ -107,6 +90,32 @@ bower will fetch proper libraries to components/ folder, which will be hosted as
 
 
 # 3. Static webapp (Client-side) support
+
+
+The structure:
+
+    webapplate /
+     ├── index.html
+     └── public
+         ├── index.html
+         ├── manifest.webapp 
+         ├── manifest.appcache
+         ├── js 
+         │   ├── app_installer.js
+         │   └── custom.js
+         ├── style
+         │   ├── main.css
+         │   ├── custom.css
+         │   ├── images
+         │   └── icons
+         │       ├── favicon.ico
+         │       ├── icon128.png
+         │       └── apple-touch-icon-precomposed.png
+         └── test
+             ├── index.html
+             ├── integration
+             ├── unit
+             └── vendor
 
 ### index.html
 
