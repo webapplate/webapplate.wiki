@@ -60,10 +60,17 @@ To fetch dependent packages, enter the webapplate folder and run
 
     $ npm install
 
-
 ## Gruntfile.js
 
 GruntFile.js current used for appcache generator. You can refer the syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
+
+Currently Gruntfile has appcache support. You can define the rule to generate appcache here.
+
+To generate appcache, run
+
+    $ grunt
+
+the manifest.appcache will be generated at public/manifest.appcache
 
 ## components.json
 
