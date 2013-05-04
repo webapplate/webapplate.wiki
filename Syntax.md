@@ -39,38 +39,3 @@ Firebug lite serves as the debugging tool that can be installed on any browser b
 
 Add Google Analytics tracking code into your web page
 
-# The resource
-
-## favicon.ico
-
-Browser always fetch 16x16 favicon.ico.
-You can convert a favicon.ico by http://www.favicon.cc
-
-You can link ico somewhere.
-
-    <link rel="icon" href="/public/favicon.ico"  type="image/x-icon" />
-    <!--[if IE]><link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" /><![endif]-->
-
-## apple-touch-icon-precomposed.png
-
-Android and iOS device use this image as desktop bookmark.
-
-You can link to the icon from the header of your website, which allows you to custom name the icon image, as well as put it in in any directory you like.
-
-    <link rel="apple-touch-icon-precomposed" href="/public/apple-touch-icon-precomposed.png" /> 
-
-serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
-
-
-     <link rel="apple-touch-icon" href="/public/apple-touch-icon-precomposed.png" />  
-
-with this link iPhone will add glossy effect on these icon and show on screen.
-
-
-# The manifest
-
-Currently webapp Manifest is only supported from firefox https://developer.mozilla.org/en-US/docs/Apps/Manifest
-
-# The GruntFile
-
-GruntFile.js current used for appcache generator. You can refer the syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
