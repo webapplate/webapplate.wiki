@@ -5,7 +5,7 @@
 
 ### 0.5 , 2013/5
 
-* change to fit gaia file structure
+* change to fit Firefox OS [gaia file structure] (https://github.com/mozilla-b2g/gaia/tree/master/apps)
 * add [mocha](http://visionmedia.github.io/mocha/) as test framework, with [chai](http://chaijs.com/guide/styles/) assertion and [sinon](http://sinonjs.org/docs/) for spies, stubs and mocks.
 * add [[Structure]] doc to explain the overall webapplate structure.
 
