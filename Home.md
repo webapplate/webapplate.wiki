@@ -6,8 +6,8 @@
 
 ### 0.5 , 2013/5
 
-Change
-* change to fit Firefox OS [gaia file structure] (https://github.com/mozilla-b2g/gaia/tree/master/apps)
+Structure
+* change to fit Firefox OS [gaia file structure] (https://github.com/mozilla-b2g/gaia/tree/master/apps), read the [[Structure]] doc for the detail.
 
 Documents
 * [[Structure]] doc to explain the overall webapplate structure
