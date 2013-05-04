@@ -38,7 +38,7 @@ The default setting will redirect page to /public/index.html. Comment the 'meta'
 
 ## /public
 
-The structure follows Firefox OS [gaia file structure](https://github.com/mozilla-b2g/gaia/tree/master/apps).
+The structure follows Firefox OS [gaia webapp file structure](https://github.com/mozilla-b2g/gaia/tree/master/apps).
 
 ### /public/index.html
 
