@@ -2,103 +2,9 @@
 
 Webapplate denotes "webapp template". Provide 'holographic' templates that suit for both offline and server hosting webapp development. Webapplate also contains some help tools that save your time.
 
-# 1. Dynamic webapp (Server-side) support
-
-
-The structure:
-
-    webapplate /
-     ├── app.js
-     ├── views
-     │   ├── index.html
-     │   └── main.html
-     ├── package.json
-     └── public
-
-## app.js
-
-The server script written by node.js and express, which provide grade 'A' speed web server configuration in [yslow](http://developer.yahoo.com/yslow/) measurement.
-
-Use command :
-
-    node app.js
-
-to start the server with default port 8000.
-
-browse
-
-    http://localhost:8000
-
-will bring you to /index.html
-
-app.js also define the controller of server side web pages.
-
-## /views
-
-Server side templates are defined here.
-
-Default templates use the Django-like template [swig](http://paularmstrong.github.com/swig) syntax. You can change the template support in app.js.
-
-### /views/index.html
-
-It inherit template from main.html.
-The default setting will redirect page to /public/index.html. Comment the 'meta' tag can stop the redirection.
-
-### /views/main.html
-
-define basic syntax of dynamic page.
-
-## package.json
-
-Inherit the node package modules ([npm](https://npmjs.org/)) tool.
-
-To fetch dependent packages, enter the webapplate folder and run
-
-    $ npm install
-
-## /public
-
-Place to host static files.
-
 ----
 
-# 2. Help tools
-
-You can ignore help tools. But they are useful and save your time.
-
-
-The structure:
-
-    webapplate /
-     ├── Gruntfile.js
-     └── component.json
-
-## Gruntfile.js
-
-Currently Gruntfile has client-side test and appcache support. You can run tasks and define the rule to generate appcache here.
-
-You can refer the appcache generator syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
-
-To autotest and generate appcache, run
-
-    $ grunt
-
-The test result will be reported on console and the manifest.appcache will be generated at public/manifest.appcache
-
-## component.json
-
-[bower](http://sindresorhus.com/bower-components/) use components.json to manage Javascript libraries.
-
-To manage libraries, config component.json and run
-
-    $ bower install
-
-bower will fetch proper libraries to components/ folder, which will be hosted as /public/lib folder.
-
-
-----
-
-# 3. Static webapp (Client-side) support
+# 1. Static webapp (Client-side) support
 
 The structure:
 
@@ -177,3 +83,99 @@ We have to manually include files in /public/test/unit folder to this file for t
 ### /public/test/unit
 
 The place to put test cases.
+
+----
+
+# 2. Help tools
+
+You can ignore help tools. But they are useful and save your time.
+
+
+The structure:
+
+    webapplate /
+     ├── Gruntfile.js
+     └── component.json
+
+## Gruntfile.js
+
+Currently Gruntfile has client-side test and appcache support. You can run tasks and define the rule to generate appcache here.
+
+You can refer the appcache generator syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
+
+To autotest and generate appcache, run
+
+    $ grunt
+
+The test result will be reported on console and the manifest.appcache will be generated at public/manifest.appcache
+
+## component.json
+
+[bower](http://sindresorhus.com/bower-components/) use components.json to manage Javascript libraries.
+
+To manage libraries, config component.json and run
+
+    $ bower install
+
+bower will fetch proper libraries to components/ folder, which will be hosted as /public/lib folder.
+
+
+----
+
+# 3. Dynamic webapp (Server-side) support
+
+
+The structure:
+
+    webapplate /
+     ├── app.js
+     ├── views
+     │   ├── index.html
+     │   └── main.html
+     ├── package.json
+     └── public
+
+## app.js
+
+The server script written by node.js and express, which provide grade 'A' speed web server configuration in [yslow](http://developer.yahoo.com/yslow/) measurement.
+
+Use command :
+
+    node app.js
+
+to start the server with default port 8000.
+
+browse
+
+    http://localhost:8000
+
+will bring you to /index.html
+
+app.js also define the controller of server side web pages.
+
+## /views
+
+Server side templates are defined here.
+
+Default templates use the Django-like template [swig](http://paularmstrong.github.com/swig) syntax. You can change the template support in app.js.
+
+### /views/index.html
+
+It inherit template from main.html.
+The default setting will redirect page to /public/index.html. Comment the 'meta' tag can stop the redirection.
+
+### /views/main.html
+
+define basic syntax of dynamic page.
+
+## package.json
+
+Inherit the node package modules ([npm](https://npmjs.org/)) tool.
+
+To fetch dependent packages, enter the webapplate folder and run
+
+    $ npm install
+
+## /public
+
+Place to host static files.
