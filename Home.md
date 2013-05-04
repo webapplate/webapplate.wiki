@@ -10,6 +10,7 @@
 * add [mocha](http://visionmedia.github.io/mocha/) as test framework, with [chai](http://chaijs.com/guide/styles/) assertion and [sinon](http://sinonjs.org/docs/) for spies, stubs and mocks.
 * integrate client-side commandline mocha test with [mocha-phantomjs](https://github.com/metaskills/mocha-phantomjs) script.
 * Wrote docs. [[Structure]] doc to explain the overall webapplate structure, and [[Deployment]] doc to explain the deployment steps for production.
+* Run test cases with [Travis CI](https://travis-ci.org/gasolin/webapplate)
 
 ### 0.4 , 2013/3
 
