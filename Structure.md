@@ -86,7 +86,8 @@ bower will fetch proper libraries to components/ folder, which will be hosted as
 
 ## /public
 
-The structure follows [Firefox OS gaia apps](https://github.com/mozilla-b2g/gaia/tree/master/apps).
+The structure follows Firefox OS [gaia file structure](https://github.com/mozilla-b2g/gaia/tree/master/apps).
+
 
 ### manifest.json
 
