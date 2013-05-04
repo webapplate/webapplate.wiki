@@ -1,6 +1,6 @@
 # The structure
 
-Webapplate denotes "webapp template". Provide templates that suit for both offline and server hosting webapp development. Webapplate also contains some help tools that save your time.
+Webapplate denotes "webapp template". Provide 'holographic' templates that suit for both offline and server hosting webapp development. Webapplate also contains some help tools that save your time.
 
 The structure:
 
