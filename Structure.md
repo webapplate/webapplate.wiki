@@ -1,5 +1,9 @@
 # The structure
 
+Webapplate denotes "webapp template". Provide templates that suit for both offline and server hosting webapp development.
+
+The structure:
+
     webapplate /
      ├── app.js
      ├── views
