@@ -1,6 +1,5 @@
 * [[RoadMap]]
 * The webappliate [[Structure]] Explanation
-* Build-in Template [[Syntax]] Explanation
 
 ## ChangeLog
 
