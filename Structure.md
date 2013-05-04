@@ -85,7 +85,7 @@ To autotest and generate appcache, run
 
 The test result will be reported on console and the manifest.appcache will be generated at public/manifest.appcache
 
-## components.json
+## component.json
 
 [bower](http://sindresorhus.com/bower-components/) use components.json to manage Javascript libraries.
 
