@@ -1,8 +1,64 @@
+# Static hosting
+
+You can use any server to host static pages for webapplate inherit website. Here are some options for reference.
+
+## Local host with Node.js
+
+1. install [node.js](http://www.nodejs.org)
+
+2. To fetch dependent packages, enter the webapplate folder and run
+
+        $ npm install
+
+3. To start the server, run
+
+        $ node app.js
+
+Now you can open browser and see the web page at localhost:8000 
+
+
+## Host by Github Static Page
+
+Note that Github is mainly for opensource project. thus your website code is visible to everybody.
+
+### Setup a new project
+
+1. Go to [http://github.com](http://github.com) and register an account.
+2. Create a project by click 'create a new repo' on top right corner next to your nickname.
+3. Choose the 'Repository name' then click 'Create repository' button.
+
+### deploy your project
+
+Github use a special 'gh-page' branch to host static page.
+
+1. So edit your webapplate .git/config file, change the default remote to <your-project-name>.git
+
+ex:
+
+    [remote "origin"]
+        fetch = +refs/heads/*:refs/remotes/origin/*
+        url = https://github.com/<your account>/<your-project-name>.git
+
+2. branch a gh-page branch
+
+    $ git branch gh-page
+    $ git checkout gh-page
+
+3. Edit your webapp here and commit your change
+
+4. git push the gh-page branch to github
+
+    $ git push origin gh-page
+
+
 # Instructions to deploy webapplate website
+
+
+----
 
 # Dynamic hosting
 
-## appfog
+## Host by appfog
 
 ### Setup a new project
 
@@ -31,7 +87,7 @@ Done!
 
 You may want to learn more from [appfog Documentation](https://docs.appfog.com/languages/node)
 
-## Heroku
+## Host by Heroku
 
 ### Setup a new project
 
@@ -41,25 +97,18 @@ You may want to learn more from [appfog Documentation](https://docs.appfog.com/l
 
 ### deploy your project
 
-1. git clone git@heroku.com:<your project name>.git -o heroku
+1. clone the default project source from heroku
+
+    $ git clone git@heroku.com:<your project name>.git -o heroku
+
 2. replace content to yours
-3. git push
+3. git push the repository to heroku
+
+    $ git push
 
 Done!
 
 ### Reference
 
 You may want to learn more from [Heroku Documentation](https://devcenter.heroku.com/)
-
-# Static hosting
-
-## Github Page
-
-### Setup a new project
-
-1. Go to [http://github.com](http://github.com) and register an account.
-2. Create a project by click 'create a new repo' on top right corner next to your nickname.
-3. Choose the 'Repository name' then click 'Create repository' button.
-
-
 
