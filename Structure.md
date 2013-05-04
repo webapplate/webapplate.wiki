@@ -54,6 +54,13 @@ define basic syntax of dynamic page.
 
 ## package.json
 
+Inherit the node package modules ([npm](https://npmjs.org/)) tool.
+
+To fetch dependent packages, enter the webapplate folder and run
+
+    $ npm install
+
+
 ## Gruntfile.js
 
 GruntFile.js current used for appcache generator. You can refer the syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
