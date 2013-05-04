@@ -36,7 +36,7 @@ The structure:
              ├── unit
              └── vendor
 
-# Server side support
+# 1. Dynamic webapp (Server-side) support
 
 ## app.js
 
@@ -79,7 +79,7 @@ To fetch dependent packages, enter the webapplate folder and run
 
     $ npm install
 
-# Help tools
+# 2. Help tools
 
 You can ignore help tools. But they are useful and save your time.
 
@@ -106,7 +106,7 @@ To manage libraries, config component.json and run
 bower will fetch proper libraries to components/ folder, which will be hosted as /public/lib folder.
 
 
-# Static web support
+# 3. Static webapp (Client-side) support
 
 ## /public
 
