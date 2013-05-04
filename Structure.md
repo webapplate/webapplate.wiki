@@ -86,7 +86,17 @@ bower will fetch proper libraries to components/ folder, which will be hosted as
 
 ## /public
 
-### favicon.ico
+The structure follows [Firefox OS gaia apps](https://github.com/mozilla-b2g/gaia/tree/master/apps).
+
+### manifest.json
+
+Currently webapp Manifest is only supported from firefox https://developer.mozilla.org/en-US/docs/Apps/Manifest
+
+### index.html
+
+Here is the build-in Template [[Syntax]] Explanation.
+
+### /public/style/icons/favicon.ico
 
 Browser always fetch 16x16 favicon.ico.
 You can convert a favicon.ico by http://www.favicon.cc
@@ -96,7 +106,7 @@ You can link ico somewhere.
     <link rel="icon" href="/public/favicon.ico"  type="image/x-icon" />
     <!--[if IE]><link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" /><![endif]-->
 
-### apple-touch-icon-precomposed.png
+### /public/style/icons/apple-touch-icon-precomposed.png
 
 Android and iOS device use this image as desktop bookmark.
 
@@ -106,13 +116,6 @@ You can link to the icon from the header of your website, which allows you to cu
 
 serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
 
-
      <link rel="apple-touch-icon" href="/public/apple-touch-icon-precomposed.png" />  
 
 with this link iPhone will add glossy effect on these icon and show on screen.
-
-
-## The manifest
-
-Currently webapp Manifest is only supported from firefox https://developer.mozilla.org/en-US/docs/Apps/Manifest
-
