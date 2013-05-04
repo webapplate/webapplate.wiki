@@ -21,6 +21,32 @@ This is more widely supported by modern smartphones, including but not limited t
 
 Force IE run in latest mode.
 
+## favicon.ico
+
+Browser always fetch a 16x16 favicon.ico. If not found browser will return 404, which waste some time. 
+So provide a default icon file is a best practice.
+
+You can convert a favicon.ico by http://www.favicon.cc
+
+You can link ico somewhere.
+
+    <link rel="icon" href="/public/favicon.ico"  type="image/x-icon" />
+    <!--[if IE]><link rel="shortcut icon" href="/public/favicon.ico"  type="image/x-icon" /><![endif]-->
+
+## apple-touch-icon-precomposed.png
+
+Android and iOS device use this image as desktop bookmark.
+
+You can link to the icon from the header of your website, which allows you to custom name the icon image, as well as put it in in any directory you like.
+
+    <link rel="apple-touch-icon-precomposed" href="/public/apple-touch-icon-precomposed.png" /> 
+
+serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
+
+     <link rel="apple-touch-icon" href="/public/apple-touch-icon-precomposed.png" />  
+
+with this link iPhone will add glossy effect on these icon and show on screen.
+
 ## Debugger
 
     <!-- Debugger - remove for production -->
