@@ -42,8 +42,8 @@ The structure follows Firefox OS [gaia webapp file structure](https://github.com
 
 ### /public/index.html
 
-The main entrypoint of webapplate.
-It contains many best practice learned from several places.
+The main entrypoint of webapplate based on [Mobile Boilerplate](https://github.com/h5bp/mobile-boilerplate).
+It contains many best practices and support webapp-installer script.
 Here is the detail Template [[Syntax]] Explanation.
 
 ### /public/style/main.css
