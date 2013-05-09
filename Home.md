@@ -1,6 +1,6 @@
 * [[RoadMap]]
 * The webappliate [[Structure]] Explanation
-* Dynamic or Static webapp [[Deployment]] guides
+* Dynamic and Static webapp [[Deployment]] guides
 
 ## ChangeLog
 
