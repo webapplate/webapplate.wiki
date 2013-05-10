@@ -1,4 +1,6 @@
-# Packaged App
+## packaged webapp, static hosting, or dynamic hosting
+
+# Packaged WebApp
 
 Run command 
 
