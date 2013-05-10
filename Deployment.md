@@ -34,7 +34,7 @@ Another thing is to modify `/public/manifest.webapp` and replace paths to reflec
 * `/manifest.appcache` to `/public/manifest.appcache`
 * `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
 
-## Local host with Node.js
+## 2.2.1 Local host with Node.js
 
 1. install [node.js](http://www.nodejs.org)
 
@@ -51,7 +51,7 @@ Now you can open browser and see the web page at localhost:8000
 It's mainly used in local development. But if you are familiar with server-side skill, you can host the web on your own server with some configuration.
 
 
-## 2.3 Host by Github Static Page
+## 2.2.2 Host by Github Static Page
 
 ### before proceed: change .webapp path to /public
 
