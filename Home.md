@@ -11,6 +11,7 @@
 * support `grunt pack` command to generate packaged webapp
 * support `grunt static` command to generate static web page from /public folder
 * support `grunt clean` command to clean `dist` folder
+* add [[Dynamic]] web development doc
 
 ### 0.5 , 2013/5/8
 
