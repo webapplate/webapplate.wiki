@@ -4,7 +4,12 @@
 
 ## ChangeLog
 
-### 0.5 , 2013/5
+### 0.6, 2013/5
+
+* use static page by default
+* support 'grunt pack' command to generate packaged webapp
+
+### 0.5 , 2013/5/8
 
 Structure
 * change to fit Firefox OS [gaia webapp file structure] (https://github.com/mozilla-b2g/gaia/tree/master/apps), read the [[Structure]] doc for the detail.
