@@ -1,4 +1,3 @@
-
 ## How to enable dynamic web page development in webapplate
 
 Look into `app.js`
@@ -8,3 +7,5 @@ Look into `app.js`
 2. Uncomment `app.get('/',` route. 
 
 Now you can follow [express](http://www.expressjs.com/) documentation to do any dynamic web development.
+
+webapplate use the Django-like template swig syntax to render templates from /views folder.
