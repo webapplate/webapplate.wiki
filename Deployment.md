@@ -1,6 +1,6 @@
 ## packaged webapp, static hosting, or dynamic hosting
 
-# Packaged WebApp
+# 1. Packaged WebApp
 
 Run command 
 
@@ -14,7 +14,7 @@ You can upload those files to [Firefox Marketplace](https://marketplace.firefox.
 
 Besides packaged app, you can use any server to host static pages for webapplate inherit website. Here are some options for reference.
 
-## export a static site
+## 2.1 export a static site
 
 You can run command
 
@@ -24,7 +24,7 @@ to generate a static website in `dist/` folder. Then you could publish it anywhe
 
 You can post the path `http://<your domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
-## without export
+## 2.2 use the webapplate without export
 
 ### before proceed: change .webapp path to /public
 
@@ -51,7 +51,15 @@ Now you can open browser and see the web page at localhost:8000
 It's mainly used in local development. But if you are familiar with server-side skill, you can host the web on your own server with some configuration.
 
 
-## Host by Github Static Page
+## 2.3 Host by Github Static Page
+
+### before proceed: change .webapp path to /public
+
+Another thing is to modify `/public/manifest.webapp` and replace paths to reflect the path change.
+
+* `/index.html` to `/public/index.html`
+* `/manifest.appcache` to `/public/manifest.appcache`
+* `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
 
 Note that Github is mainly used for opensource project. thus your website code is visible to anyone.
 
@@ -91,7 +99,7 @@ You can post the path `http://<your account>.github.io/<your project-name>/publi
 
 ----
 
-# Dynamic hosting
+# 3. Dynamic hosting
 
 To hosted in dynamic web server, you've follow the guide for configure the [[Dynamic]] page.
 
@@ -103,7 +111,7 @@ Another thing is to modify `/public/manifest.webapp` and replace paths to reflec
 * `/manifest.appcache` to `/public/manifest.appcache`
 * `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
 
-## Host by appfog
+## 3.1 Host by appfog
 
 ### Setup a new project
 
@@ -134,7 +142,7 @@ You can past `http://<domain>/public/manifest.webapp` to [Firefox Marketplace](h
 
 You may want to learn more from [appfog Documentation](https://docs.appfog.com/languages/node)
 
-## Host by Heroku
+## 3.2 Host by Heroku
 
 ### Setup a new project
 
