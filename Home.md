@@ -1,6 +1,7 @@
 * [[RoadMap]]
 * The webappliate [[Structure]] Explanation
 * Dynamic and Static webapp [[Deployment]] guides
+* [Enable dynamic page development](Dynamic)
 
 ## ChangeLog
 
