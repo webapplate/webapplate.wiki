@@ -10,6 +10,8 @@ to run auto test, generate appcache file, and packed the packaged app in `dist/`
 
 You can upload those files to [Firefox Marketplace](https://marketplace.firefox.com/).
 
+----
+
 # 2. Static hosting
 
 Besides packaged app, you can use any server to host static pages for webapplate inherit website. Here are some options for reference.
@@ -83,9 +85,6 @@ ex:
 4. git push the gh-page branch to github
 
     $ git push origin gh-page
-
-
-# Instructions to deploy webapplate website
 
 You can post the path `http://<your account>.github.io/<your project-name>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
