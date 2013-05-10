@@ -1,0 +1,9 @@
+# How to enable dynamic web page development in webapplate
+
+Look into `app.js`
+
+1. change `app.use("/".....` to `app.use("/publish".....`, which will move all static resources into `publish` path.
+
+2. Uncomment `app.get('/',` route. 
+
+Now you can follow [express](http://www.expressjs.com/) documentation to do any dynamic web development.
