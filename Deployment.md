@@ -1,6 +1,16 @@
+# Packaged App
+
+Run command 
+
+    $ grunt pack
+
+to run auto test, generate appcache, and packed the packaged app in dist/ folder. You'll get update.webapp and application.zip file.
+
+You can upload those files to [Firefox Marketplace](https://marketplace.firefox.com/).
+
 # Static hosting
 
-You can use any server to host static pages for webapplate inherit website. Here are some options for reference.
+Besides packaged app, you can use any server to host static pages for webapplate inherit website. Here are some options for reference.
 
 ## Local host with Node.js
 
