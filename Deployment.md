@@ -53,14 +53,6 @@ It's mainly used in local development. But if you are familiar with server-side 
 
 ## 2.2.2 Host by Github Static Page
 
-### before proceed: change .webapp path to /public
-
-Another thing is to modify `/public/manifest.webapp` and replace paths to reflect the path change.
-
-* `/index.html` to `/public/index.html`
-* `/manifest.appcache` to `/public/manifest.appcache`
-* `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
-
 Note that Github is mainly used for opensource project. thus your website code is visible to anyone.
 
 ### Setup a new project
