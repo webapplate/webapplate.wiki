@@ -1,13 +1,21 @@
-Monitored features that want to be land into nodera:
+Monitored features that want to be land into webapplate:
 Welcome to suggest features that help webapp developers.
 
 # Short term
 
- * add grunt.js task to verify and export minified site folder, to optimize performance
+ * examples & guides
+ * add grunt.js task to validate works
+   * js - contrib-jshint, jslint, jsvalidate, jshint, linter
+   * css - contrib-csslint
+   * html - html
+   * manifest.webapp
+
+ * to optimize performance
    * htmlmin https://npmjs.org/package/grunt-contrib-htmlmin
    * cssmin https://npmjs.org/package/grunt-contrib-cssmin
    * uglify https://npmjs.org/package/grunt-contrib-uglify , minified
- * Learn from Firefox OS Boilerplate App https://github.com/robnyman/Firefox-OS-Boilerplate-App
+ 
+* Learn from Firefox OS Boilerplate App https://github.com/robnyman/Firefox-OS-Boilerplate-App
 
 # Mid term
 
@@ -18,12 +26,6 @@ Welcome to suggest features that help webapp developers.
 
  * provide template by grunt.js
    * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
-
- * add grunt.js task to validate works
-   * js - contrib-jshint, jslint, jsvalidate, jshint, linter
-   * css - contrib-csslint
-   * html - html
-   * manifest.webapp
 
  * (?) add grunt.js task to move bower package into public/lib folder
  
