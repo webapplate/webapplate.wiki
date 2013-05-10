@@ -68,6 +68,8 @@ ex:
 
 # Dynamic hosting
 
+To hosted in dynamic web server, you've follow the guide for configure the [[Dynamic]] page.
+
 ## Host by appfog
 
 ### Setup a new project
