@@ -70,6 +70,7 @@ ex:
 
 # Instructions to deploy webapplate website
 
+You can post the path `http://<your account>.github.io/<your project-name>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
 ----
 
@@ -110,6 +111,8 @@ Another thing is to modify `/public/manifest.webapp` and replace paths to reflec
 
 Done!
 
+You can past `http://<domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
+
 ### Reference
 
 You may want to learn more from [appfog Documentation](https://docs.appfog.com/languages/node)
@@ -134,6 +137,8 @@ You may want to learn more from [appfog Documentation](https://docs.appfog.com/l
     $ git push
 
 Done!
+
+You can past `http://<domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
 ### Reference
 
