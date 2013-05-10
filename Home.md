@@ -8,7 +8,9 @@
 ### 0.6, 2013/5
 
 * use static page by default
-* support 'grunt pack' command to generate packaged webapp
+* support `grunt pack` command to generate packaged webapp
+* support `grunt static` command to generate static web page from /public folder
+* support `grunt clean` command to clean `dist` folder
 
 ### 0.5 , 2013/5/8
 
