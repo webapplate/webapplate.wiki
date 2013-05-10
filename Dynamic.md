@@ -1,4 +1,5 @@
-# How to enable dynamic web page development in webapplate
+
+## How to enable dynamic web page development in webapplate
 
 Look into `app.js`
 
