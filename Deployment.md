@@ -12,6 +12,18 @@ You can upload those files to [Firefox Marketplace](https://marketplace.firefox.
 
 Besides packaged app, you can use any server to host static pages for webapplate inherit website. Here are some options for reference.
 
+## export a static site
+
+You can run command
+
+    $ grunt static
+
+to generate a static website in `dist/` folder. Then you could publish it anywhere.
+
+You can post the path `http://<your domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
+
+## without export
+
 ### before proceed: change .webapp path to /public
 
 Another thing is to modify `/public/manifest.webapp` and replace paths to reflect the path change.
@@ -33,6 +45,9 @@ Another thing is to modify `/public/manifest.webapp` and replace paths to reflec
         $ node app.js
 
 Now you can open browser and see the web page at localhost:8000 
+
+It's mainly used in local development. But if you are familiar with server-side skill, you can host the web on your own server with some configuration.
+
 
 ## Host by Github Static Page
 
