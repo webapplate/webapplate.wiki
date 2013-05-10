@@ -17,7 +17,7 @@ Automation
 
 Documents
 * add [[Dynamic]] web development doc
-* improve [[Deployment]] doc
+* improve [[Deployment]] doc and add `packaged app` section
 
 ### 0.5 , 2013/5/8
 
