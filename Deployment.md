@@ -8,9 +8,17 @@ to run auto test, generate appcache file, and packed the packaged app in `dist/`
 
 You can upload those files to [Firefox Marketplace](https://marketplace.firefox.com/).
 
-# Static hosting
+# 2. Static hosting
 
 Besides packaged app, you can use any server to host static pages for webapplate inherit website. Here are some options for reference.
+
+### before proceed: change .webapp path to /public
+
+Another thing is to modify `/public/manifest.webapp` and replace paths to reflect the path change.
+
+* `/index.html` to `/public/index.html`
+* `/manifest.appcache` to `/public/manifest.appcache`
+* `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
 
 ## Local host with Node.js
 
@@ -26,10 +34,9 @@ Besides packaged app, you can use any server to host static pages for webapplate
 
 Now you can open browser and see the web page at localhost:8000 
 
-
 ## Host by Github Static Page
 
-Note that Github is mainly for opensource project. thus your website code is visible to everybody.
+Note that Github is mainly used for opensource project. thus your website code is visible to anyone.
 
 ### Setup a new project
 
@@ -70,6 +77,14 @@ ex:
 
 To hosted in dynamic web server, you've follow the guide for configure the [[Dynamic]] page.
 
+### before proceed: change .webapp path to /public
+
+Another thing is to modify `/public/manifest.webapp` and replace paths to reflect the path change.
+
+* `/index.html` to `/public/index.html`
+* `/manifest.appcache` to `/public/manifest.appcache`
+* `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
+
 ## Host by appfog
 
 ### Setup a new project
@@ -83,7 +98,7 @@ To hosted in dynamic web server, you've follow the guide for configure the [[Dyn
 
 1. install appfog tool:
 
-    # npm install af
+    $ npm install af
 
 2. login appfog with af. You need enter your email address and appfog password here
 
