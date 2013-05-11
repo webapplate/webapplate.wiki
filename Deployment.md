@@ -26,7 +26,7 @@ You can run command
 
 to generate a static website in `dist/` folder. Then you could publish it anywhere.
 
-You can post the path `http://<your domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
+Once the site is deployed, you can post the path `http://<your domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
 ## 2.2 use the webapplate without export
 
