@@ -20,6 +20,7 @@ Packaged webapp support
 Enhanced Automation
 * support `grunt static` command to generate static web page from `/public` folder
 * support `grunt clean` command to clean `dist` folder
+* add blanket integration for test coverage in browser
 
 Documents
 * add [[Dynamic]] web development doc
