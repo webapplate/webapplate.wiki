@@ -17,12 +17,6 @@ Support Mozilla projects
   * persona integration
   * open badge integration
 
-Support Chrome app
-  * support chrome webapp https://developers.google.com/chrome/apps/docs/developers_guide
-  * support chrome packaged app http://developer.chrome.com/apps/about_apps.html
-  * support chrome app and ios app installer
-    * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
-
   * (?) add grunt.js task to move bower package into public/lib folder
 
  * add grunt.js task to validate works
@@ -39,6 +33,12 @@ Support Chrome app
 # Long term
 
   * powerful build script refer to https://github.com/h5bp/ant-build-script
+
+Support Chrome app
+  * support chrome webapp https://developers.google.com/chrome/apps/docs/developers_guide
+  * support chrome packaged app http://developer.chrome.com/apps/about_apps.html
+  * support chrome app and ios app installer
+    * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
 
 # Landed Features
   * support firefox os packaged app https://developer.mozilla.org/en-US/docs/Apps/Packaged_apps (0.6)
