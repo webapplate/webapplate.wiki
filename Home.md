@@ -46,7 +46,7 @@ Offline Support
 * separate app_installer.js script for mozApp (Firefox App) install detection
 
 Server Enhancement
-* get Grade 'A' in yslow performance mesurement
+* get Grade 'A' in [yslow](http://developer.yahoo.com/yslow/) performance mesurement
   * with default gzip compression support
   * with expire header support
 
