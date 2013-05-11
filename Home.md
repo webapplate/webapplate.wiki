@@ -20,7 +20,8 @@ Packaged webapp support
 Enhanced Automation
 * support `grunt static` command to generate static web page from `/public` folder
 * support `grunt clean` command to clean `dist` folder
-* add blanket integration for test coverage in browser
+* add [blanket](http://blanketjs.org/) integration for test coverage in browser
+* update test vendors: mocha 1.9.0, chai 1.6.0, sinon 1.7.1
 
 Documents
 * add [[Dynamic]] web development doc
