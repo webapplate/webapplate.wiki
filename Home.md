@@ -10,14 +10,18 @@
 Structure
 * use static page by default
 
-Automation
+Packaged webapp support
 * support `grunt pack` command to generate packaged webapp
-* support `grunt static` command to generate static web page from /public folder
+* able to install packaged webapp locally via test server
+* improve [[Deployment]] doc and add `packaged app` section
+* update [[Syntax]] doc to add `packaged` app related section
+
+Enhanced Automation
+* support `grunt static` command to generate static web page from `/public` folder
 * support `grunt clean` command to clean `dist` folder
 
 Documents
 * add [[Dynamic]] web development doc
-* improve [[Deployment]] doc and add `packaged app` section
 
 ### 0.5 , 2013/5/8
 
