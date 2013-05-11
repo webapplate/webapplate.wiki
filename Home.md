@@ -1,5 +1,6 @@
 * Project [[RoadMap]]
 * The webappliate [[Structure]] Explanation
+* [[Development]] configurations (setups) for different type of webapp
 * Dynamic and Static webapp [[Deployment]] guides
 * Howto enable [[Dynamic]] web development in webapplate
 
@@ -22,6 +23,7 @@ Enhanced Automation
 
 Documents
 * add [[Dynamic]] web development doc
+* add [[Development]] configurations doc
 
 ### 0.5 , 2013/5/8
 
