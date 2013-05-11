@@ -15,7 +15,7 @@ Packaged webapp packed resources for offline use.
 
 Definitly you should try to use [Firefox OS Simulator](https://developer.mozilla.org/en-US/docs/Tools/Firefox_OS_Simulator) for early stage development.
 
-The easiest is add `manifest.webapp` into Firefox OS Simulator dashboard. The `manifest.webapp` will be validated and packaged to run in simulator. And if you connect your device with your desktop. You are able to 'push' your webapp into real device via Firefox OS Simulator to check if your webapp works well.
+The easiest is add `manifest.webapp` into Firefox OS Simulator dashboard. The `manifest.webapp` will be validated and packaged your webapp to run in simulator. And if you connect your device with your desktop. You are able to 'push' your webapp into real device via Firefox OS Simulator to check if your webapp works well.
 
 
 ## Local host webapp with Node.js
