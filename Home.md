@@ -41,9 +41,9 @@ Tests Support
 
 Offline Support
 * support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
-* support default manifest.appcache template
+* support default `manifest.appcache` template
 * patch grunt-manifest to support cachePrefix
-* separate app_installer.js script for mozApp (Firefox App) install detection
+* separate `app_installer.js` script for mozApp (Firefox App) install detection
 
 Server Enhancement
 * get Grade 'A' in [yslow](http://developer.yahoo.com/yslow/) performance mesurement
@@ -54,13 +54,13 @@ Other boilerplate enhancements
 * rename to webapplate
 * support favicon and iOS/Android Homescreen Bookmark icon
 * step bower and font-awesome back from default until have more graceful integration.
-* support /index.html for development without server
+* add `/index.html` for development without server
 
 ### 0.3 , 2013/2
 
 * Listen to port 8000
-* add static webapp template in /public
-* add webapp install detection script in /public/index.html
+* add static webapp template in `/public`
+* add webapp install detection script in `/public/index.html`
 
 ### 0.2
 
