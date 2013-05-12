@@ -11,7 +11,7 @@ Inherit from web, there are two kinds of Hosted webapp:
 
 Packaged webapp packed resources for offline use.
 
-## approach
+## Use Firefox OS Simulator
 
 Definitly you should try to use [Firefox OS Simulator](https://developer.mozilla.org/en-US/docs/Tools/Firefox_OS_Simulator) for early stage development.
 
