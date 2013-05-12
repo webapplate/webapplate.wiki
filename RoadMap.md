@@ -4,9 +4,11 @@ Welcome to suggest features that help webapp developers.
 # Short term
 
   * examples & guides
-  * webpayment integration
+    * Port Firefox OS Boilerplate to webapplate https://github.com/robnyman/Firefox-OS-Boilerplate-App
+    * migrate Firefox OS UI Demos to webapplate
 
-  * Learn from Firefox OS Boilerplate App https://github.com/robnyman/Firefox-OS-Boilerplate-App
+  * server-side mocha test
+  * server-side blanket test coverage
 
   * Generator: provide template by grunt.js
     * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
@@ -14,6 +16,7 @@ Welcome to suggest features that help webapp developers.
 # Mid term
 
 Support Mozilla projects
+  * webpayment integration
   * persona integration
   * open badge integration
 
