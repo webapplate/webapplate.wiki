@@ -51,7 +51,7 @@ Read [[Dynamic]] doc to enable dynamic web development function if you want to m
 
 ----
 
-## Local host packaged app for install
+## Locally install packaged webapp into real device
 
 1. modify app.js
 
