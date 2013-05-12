@@ -12,6 +12,8 @@ You can upload `package.zip` file to [Firefox Marketplace](https://marketplace.f
 
 Note the packaged app should follow [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP/Default_CSP_restrictions) (CSP) rules.
 
+Read [[Development]] if you want to install packaged webapp locally.
+
 ----
 
 # 2. Static hosting
