@@ -39,14 +39,6 @@ It's mainly used in local development. But if you are familiar with server-side 
 You can check your desktop's ip address via `ifconfig` or `ipconfig`(windows) command, and type `http://<real ip>:8000/` in device browser to install webapp from local server.
 
 
-### before proceed: change .webapp path to /public
-
-Another thing is to modify `/public/manifest.webapp` and replace paths to reflect the path change.
-
-* `/index.html` to `/public/index.html`
-* `/manifest.appcache` to `/public/manifest.appcache`
-* `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
-
 Read [[Dynamic]] doc to enable dynamic web development function if you want to make a dynamic hosted webapp.
 
 ----
