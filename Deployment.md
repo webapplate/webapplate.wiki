@@ -1,18 +1,22 @@
 ## packaged webapp, static hosting, or dynamic hosting
 
-# 1. Packaged WebApp
 
-Run command 
+# 1. Dynamic hosting
 
-    $ grunt pack
+To hosted web in service provider, You don't need to change any settings before deploy your website.
 
-to run auto test, generate appcache file, and packed the packaged app in `dist/` folder. You'll get `manifest.webapp` and `package.zip` file.
+## 1.1 Host by appfog
 
-You can upload `package.zip` file to [Firefox Marketplace](https://marketplace.firefox.com/).
+Read [[AppfogDeployment]] for detail.
 
-Note the packaged app should follow [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP/Default_CSP_restrictions) (CSP) rules.
+## 1.2 Host by Heroku
 
-Read [[Development]] if you want to install packaged webapp locally.
+Read [[HerokuDeployment]] for detail.
+
+## 1.3 Enable dynamic web page support
+
+If you need dynamic web page support, you can follow the guide to enable the [[Dynamic]] page capability with [express](http://expressjs.com/).
+
 
 ----
 
@@ -40,23 +44,22 @@ Another thing is to modify `/public/manifest.webapp` and replace paths to reflec
 * `/manifest.appcache` to `/public/manifest.appcache`
 * `/style/icons/icon128.png` to `/public/style/icons/icon128.png`
 
-## Host by Github Static Page
+## 2.2.1 Host by Github Static Page
 
 Read [[GithubDeployment]] for detail.
 
 ----
 
-# 3. Dynamic hosting
+# 3. Packaged WebApp
 
-To hosted web in service provider, You don't need to change any settings before deploy your website.
+Run command 
 
-If you need dynamic web page support, you can follow the guide to enable the [[Dynamic]] page capability with [express](http://expressjs.com/).
+    $ grunt pack
 
-## 3.1 Host by appfog
+to run auto test, generate appcache file, and packed the packaged app in `dist/` folder. You'll get `manifest.webapp` and `package.zip` file.
 
-Read [[AppfogDeployment]] for detail.
+You can upload `package.zip` file to [Firefox Marketplace](https://marketplace.firefox.com/).
 
-## 3.2 Host by Heroku
+Note the packaged app should follow [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP/Default_CSP_restrictions) (CSP) rules.
 
-Read [[HerokuDeployment]] for detail.
-
+Read [[Development]] if you want to install packaged webapp locally.
