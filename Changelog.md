@@ -1,5 +1,3 @@
-## ChangeLog
-
 ### 0.6, 2013/5
 
 Structure
