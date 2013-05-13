@@ -16,7 +16,7 @@ Welcome to suggest features that help webapp developers.
 # Mid term
 
 Support Mozilla projects
-  * webpayment integration
+  * webpayment integration, refer to https://github.com/Jaxo/fxosstub
   * persona integration
   * open badge integration
 
