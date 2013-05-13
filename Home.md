@@ -1,80 +1,11 @@
-* Project [[RoadMap]]
+
+## Documentation
+
 * The webappliate [[Structure]] Explanation
 * [[Development]] configurations (setups) for different type of webapp
 * Dynamic and Static webapp [[Deployment]] guides
 * Howto enable [[Dynamic]] web development in webapplate
 
-## ChangeLog
-
-### 0.6, 2013/5
-
-Structure
-* use static page (root path is `/publish`) by default
-
-Packaged webapp support
-* support `grunt pack` command to generate packaged webapp
-* able to install packaged webapp locally via test server
-* improve [[Deployment]] doc and add `packaged app` section
-* update [[Syntax]] doc to add `packaged` app related section
-
-Enhanced Automation
-* support `grunt static` command to generate static web page from `/public` folder
-* support `grunt clean` command to clean `dist` folder
-* add [blanket](http://blanketjs.org/) integration for test coverage in browser
-* update test vendors: mocha 1.9.0, chai 1.6.0, sinon 1.7.1
-
-Documents
-* add [[Dynamic]] web development doc
-* add [[Development]] configurations doc
-* separate [[Githubdeployment]], [[AppfogDeployment]], [[HerokuDeployment]] docs
-* Improve README statements and usage guide.
-
-### 0.5 , 2013/5/8
-
-Structure
-* change to fit Firefox OS [gaia webapp file structure] (https://github.com/mozilla-b2g/gaia/tree/master/apps), read the [[Structure]] doc for the detail.
-
-Documents
-* [[Structure]] doc to explain the overall webapplate structure
-* [[Deployment]] doc to explain the deployment steps for production.
-
-Tests Support
-* add [mocha](http://visionmedia.github.io/mocha/) as test framework, with [chai](http://chaijs.com/guide/styles/) assertion and [sinon](http://sinonjs.org/docs/) for spies, stubs and mocks.
-* integrate client-side commandline mocha test with [mocha-phantomjs](https://github.com/metaskills/mocha-phantomjs) script.
-* Run test cases with [Travis CI](https://travis-ci.org/gasolin/webapplate)
-
-### 0.4 , 2013/3
-
-Offline Support
-* support appcache generator via [grunt-manifest] (https://npmjs.org/package/grunt-manifest)
-* support default `manifest.appcache` template
-* patch grunt-manifest to support cachePrefix
-* separate `app_installer.js` script for mozApp (Firefox App) install detection
-
-Server Enhancement
-* get Grade 'A' in [yslow](http://developer.yahoo.com/yslow/) performance mesurement
-  * with default gzip compression support
-  * with expire header support
-
-Other boilerplate enhancements
-* rename to webapplate
-* support favicon and iOS/Android Homescreen Bookmark icon
-* step bower and font-awesome back from default until have more graceful integration.
-* add `/index.html` for development without server
-
-### 0.3 , 2013/2
-
-* Listen to port 8000
-* add static webapp template in `/public`
-* add webapp install detection script in `/public/index.html`
-
-### 0.2
-
-* rename to noderea
-* support webapp and appcache MIME type
-* integrate bower
-
-### 0.1
-
-* init version
-* support static and dynamic web app development
+## About webapplate 
+* [[RoadMap]]
+* [[ChangeLog]]
