@@ -42,38 +42,7 @@ Another thing is to modify `/public/manifest.webapp` and replace paths to reflec
 
 ## Host by Github Static Page
 
-Note that Github is mainly used for opensource project. thus your website code is visible to anyone.
-
-### Setup a new project
-
-1. Go to [http://github.com](http://github.com) and register an account.
-2. Create a project by click 'create a new repo' on top right corner next to your nickname.
-3. Choose the 'Repository name' then click 'Create repository' button.
-
-### deploy your project
-
-Github use a special 'gh-page' branch to host static page.
-
-1. So edit your webapplate .git/config file, change the default remote to <your-project-name>.git
-
-ex:
-
-    [remote "origin"]
-        fetch = +refs/heads/*:refs/remotes/origin/*
-        url = https://github.com/<your account>/<your-project-name>.git
-
-2. branch a gh-page branch
-
-    $ git branch gh-page
-    $ git checkout gh-page
-
-3. Edit your webapp here and commit your change
-
-4. git push the gh-page branch to github
-
-    $ git push origin gh-page
-
-You can post the path `http://<your account>.github.io/<your project-name>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
+Read [[GithubDeployment]] for detail.
 
 ----
 
