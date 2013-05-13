@@ -1,4 +1,4 @@
-Appfog support plenty of languages, including node.js.
+[Appfog](https://www.appfog.com/) support plenty of languages, including node.js.
 
 ### Setup a new project
 
