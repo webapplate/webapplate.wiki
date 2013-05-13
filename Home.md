@@ -9,7 +9,7 @@
 ### 0.6, 2013/5
 
 Structure
-* use static page by default
+* use static page (root path is `/publish`) by default
 
 Packaged webapp support
 * support `grunt pack` command to generate packaged webapp
