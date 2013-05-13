@@ -1,4 +1,4 @@
-### 0.6, 2013/5
+### 0.6 , 2013/5
 
 Structure
 * use static page (root path is `/publish`) by default
