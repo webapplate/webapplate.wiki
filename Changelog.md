@@ -1,8 +1,17 @@
-### 0.6 , 2013/5
+### 0.7 , 2013/5
+
+Structure
+* update app_installer script
+
+Enhanced appcache support
+* disable appcache by default
+* add appcache offline fallback page
+* add [[Appcache]] configuration doc
+
+### 0.6 , 2013/5/13
 
 Structure
 * use static page (root path is `/publish`) by default
-* update app_installer script
 
 Packaged webapp support
 * support `grunt pack` command to generate packaged webapp
@@ -15,10 +24,6 @@ Enhanced Automation
 * support `grunt clean` command to clean `dist` folder
 * add [blanket](http://blanketjs.org/) integration for test coverage in browser
 * update test vendors: mocha 1.9.0, chai 1.6.0, sinon 1.7.1
-
-Enhanced appcache support
-* disable appcache by default
-* add [[Appcache]] configuration doc
 
 Documents
 * add [[Dynamic]] web development doc
