@@ -15,7 +15,8 @@ to
 
     <html lang="en" manifest="manifest.appcache">
 
-And try to autogenerate appcache from command line
+## Auto generate appcache manifest
+And try to auto generate appcache manifest from command line
 
     $ grunt
 
