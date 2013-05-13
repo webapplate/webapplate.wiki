@@ -48,7 +48,9 @@ Read [[GithubDeployment]] for detail.
 
 # 3. Dynamic hosting
 
-To hosted in dynamic web server, you've follow the guide for configure the [[Dynamic]] page.
+To hosted web in service provider, You don't need to change any settings before deploy your website.
+
+If you need dynamic web page support, you can follow the guide to enable the [[Dynamic]] page capability with [express](http://expressjs.com/).
 
 ## 3.1 Host by appfog
 
