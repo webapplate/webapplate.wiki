@@ -26,6 +26,8 @@ Enhanced Automation
 Documents
 * add [[Dynamic]] web development doc
 * add [[Development]] configurations doc
+* separate [[Githubdeployment]], [[AppfogDeployment]], [[HerokuDeployment]] docs
+
 
 ### 0.5 , 2013/5/8
 
