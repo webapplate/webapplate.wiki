@@ -3,6 +3,7 @@ Welcome to suggest features that help webapp developers.
 
 # Short term
 
+  * unittest build-in scripts
   * examples & guides
     * Port Firefox OS Boilerplate to webapplate https://github.com/robnyman/Firefox-OS-Boilerplate-App
     * migrate Firefox OS UI Demos to webapplate
