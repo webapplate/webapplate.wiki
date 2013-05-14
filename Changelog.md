@@ -2,6 +2,7 @@
 
 Structure
 * update app_installer script
+* fix default js codes by gjslint
 
 Enhanced appcache support
 * disable appcache by default
