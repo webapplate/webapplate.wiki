@@ -7,6 +7,7 @@ Enhanced appcache support
 * disable appcache by default
 * add appcache offline fallback page, learned from [Firefox-OS-Boilerplate-App](https://github.com/robnyman/Firefox-OS-Boilerplate-App)
 * add [[Appcache]] configuration doc
+* update [[Structure]] to reflect the change
 
 ### 0.6 , 2013/5/13
 
