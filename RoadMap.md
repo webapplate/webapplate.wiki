@@ -14,6 +14,8 @@ Welcome to suggest features that help webapp developers.
   * Generator: provide template by grunt.js
     * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
 
+  * page.js http://visionmedia.github.io/page.js/ for client side route
+
 # Mid term
 
 Support Mozilla projects
