@@ -102,6 +102,10 @@ The place to put unit test cases.
 
 The place to put integration test cases.
 
+### /public/test/vendor
+
+Include 3rd-party browser test utilities.
+
 ----
 
 # 2. Help tools
