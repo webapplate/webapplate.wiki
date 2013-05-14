@@ -1,4 +1,4 @@
-You can refter to [HTML5 mobile boilerplate] (https://github.com/h5bp/mobile-boilerplate/wiki) for more comprehensive mobile app support
+You can refter to [HTML5 mobile boilerplate] (https://github.com/h5bp/mobile-boilerplate/blob/master/doc/usage.md) for more comprehensive mobile app support
 
 # The Markup
 
