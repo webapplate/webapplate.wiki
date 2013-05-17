@@ -10,6 +10,9 @@ Enhanced appcache support
 * add [[Appcache]] configuration doc
 * update [[Structure]] to reflect the change
 
+Support server-side mocha test
+* add [[TestFramework]] doc
+
 ### 0.6 , 2013/5/13
 
 Structure
