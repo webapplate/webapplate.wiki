@@ -10,6 +10,7 @@ Welcome to suggest features that help webapp developers.
 
   * server-side mocha test
   * server-side blanket test coverage
+  * improve updating page with https://github.com/julienw/self-updating-packaged-app
 
   * Generator: provide template by grunt.js
     * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
