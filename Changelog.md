@@ -12,7 +12,8 @@ Enhanced appcache support
 
 Support server-side mocha test
 * add [[TestFramework]] doc
-* update travis ci to run server side mocha test
+* change default task to use server mocha test
+* update travis ci to run all grunt commands
 
 ### 0.6 , 2013/5/13
 
