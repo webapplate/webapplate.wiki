@@ -8,7 +8,6 @@ Welcome to suggest features that help webapp developers.
     * Port Firefox OS Boilerplate to webapplate https://github.com/robnyman/Firefox-OS-Boilerplate-App
     * migrate Firefox OS UI Demos to webapplate
 
-  * server-side mocha test
   * server-side blanket test coverage
   * improve updating page with https://github.com/julienw/self-updating-packaged-app
 
@@ -48,6 +47,7 @@ Support Chrome app
     * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
 
 # Landed Features
+  * server-side mocha test (0.7)
   * support firefox os packaged app https://developer.mozilla.org/en-US/docs/Apps/Packaged_apps (0.6)
   * add guide to upload webapp to Heroku, Appfog, or github page (0.5)
   * integrate grunt.js to provide build script (0.4)
