@@ -30,12 +30,18 @@ Run command
 
 To do the auto browser unit tests.
 
+The client side unit test will be triggered while running `grunt pack` or `grunt static` command.
 
 # 3. Server-side test
 
-Run command
+The server side unit test will be triggered while running default grunt command.
+Type
 
     $ grunt
+
+or
+
+    $ grunt mochacov
 
 To do the auto server-side unit test.
 
