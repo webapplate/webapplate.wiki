@@ -12,6 +12,7 @@ Enhanced appcache support
 
 Support server-side mocha test
 * add [[TestFramework]] doc
+* update travis ci to run server side mocha test
 
 ### 0.6 , 2013/5/13
 
