@@ -26,10 +26,6 @@ Drag and drop public/test/unittest/index.html into browser, and see the test rep
 
 Run command 
 
-    $ grunt
-
-or
-
     $ grunt mocha_phantomjs
 
 To do the auto browser unit tests.
@@ -39,7 +35,7 @@ To do the auto browser unit tests.
 
 Run command
 
-    $ mocha --ui tdd public/test/unit/test.*
+    $ grunt
 
 To do the auto server-side unit test.
 
