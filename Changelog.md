@@ -15,6 +15,10 @@ Support server-side mocha test
 * change default task to use server mocha test
 * update travis ci to run all grunt commands
 
+Support server-side coverage
+* add grunt:coverage command and export coverage.html
+* integrate and add coveralls.io badge on project page
+
 ### 0.6 , 2013/5/13
 
 Structure
