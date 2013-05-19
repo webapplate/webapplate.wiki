@@ -5,12 +5,18 @@ The ideal Test Driven Development process will be:
 3. write code
 4. automation build & test process
 
-# Setup/TearDown Environment and mockup
+# SetUp/TearDown Environment and mockups
 
 You can write plain mockup, stubs...etc,
 or use [sinon](http://sinonjs.org/docs/) to ease those tasks.
 
 `To be done`
+
+Spy: check is called
+
+    var callback = sinon.spy();
+    .....
+    assert(callback.Called)
 
 # Write test
 
