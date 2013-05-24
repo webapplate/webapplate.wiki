@@ -1,5 +1,7 @@
 Note that Github is mainly used for opensource project. thus your website code is visible to anyone.
 
+Github page hosting reference is here [https://help.github.com/articles/user-organization-and-project-pages](https://help.github.com/articles/user-organization-and-project-pages)
+
 ### Setup a new project
 
 1. Go to [http://github.com](http://github.com) and register an account.
