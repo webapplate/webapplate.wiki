@@ -47,6 +47,10 @@ serve a 57x57 png will let Android and iOS device have nice looking bookmark of 
 
 with this link iPhone will add glossy effect on these icon and show on screen.
 
+## prefetching
+
+More explaination on [http://daker.me/2013/05/5-html5-features-you-need-to-know.html] (http://daker.me/2013/05/5-html5-features-you-need-to-know.html)
+
 ## Debugger
 
     <!-- Debugger - remove for production -->
@@ -64,4 +68,5 @@ Firebug lite serves as the debugging tool that can be installed on any browser b
     </script>
 
 Add Google Analytics tracking code into your web page
+
 
