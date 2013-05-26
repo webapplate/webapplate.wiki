@@ -3,6 +3,7 @@
 Structure
 * update app_installer script
 * fix default js codes by gjslint
+* pump referenced jquery to 2.0.0
 
 Enhanced appcache support
 * disable appcache by default
