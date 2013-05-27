@@ -1,7 +1,7 @@
 ### 0.7 , 2013/5
 
 Structure
-* update app_installer script
+* update app_installer script, can update .webapp when changed version
 * fix default js codes by gjslint
 * pump referenced jquery to 2.0.0
 
