@@ -21,6 +21,7 @@ Support server-side coverage
 * integrate and add coveralls.io badge on project page
 
 * Support complexity report via [plato](https://github.com/jsoverson/plato)
+* add Complexity report section in [[TestFramework]] doc
 
 ### 0.6 , 2013/5/13
 
