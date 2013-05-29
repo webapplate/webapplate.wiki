@@ -71,3 +71,12 @@ or
 
 To do the auto server-side unit test.
 
+# Complexity report
+
+Once you run grunt script, the [complexity report](http://jscomplexity.org/complexity) will be generated into `public/test/report` folder.
+
+The complexity report includes [lines of code](http://en.wikipedia.org/wiki/Source_lines_of_code), [cyclomatic complexity](http://en.wikipedia.org/wiki/Cyclomatic_complexity), [Halstead complexity measures](http://en.wikipedia.org/wiki/Halstead_complexity_measures) and [the maintainability index](http://www.virtualmachinery.com/sidebar4.htm). 
+
+According to [this article](http://engineering.yp.com/post/js-source-analysis), Complexity is measured by the number of paths your code can take. 
+if-else statement for example will add 1 point.
+If your function is above 10, it's a good idea to refactor it.
