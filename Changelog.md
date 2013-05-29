@@ -20,6 +20,7 @@ Support server-side coverage
 * add grunt:coverage command and export coverage.html
 * integrate and add coveralls.io badge on project page
 
+Support complexity report
 * Support complexity report via [plato](https://github.com/jsoverson/plato)
 * add Complexity report section in [[TestFramework]] doc
 
