@@ -3,6 +3,7 @@
 Structure
 * change tests to follow gaia test's _test.js conventions
 
+* update test vendors: update sinon to 1.7.1
 
 ### 0.7 , 2013/5
 
