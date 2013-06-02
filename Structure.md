@@ -148,6 +148,9 @@ You could learn [Packaged App](https://developer.mozilla.org/en-US/docs/Web/Apps
 
 You should remove the `appcache_path` in `manifest.webapp` to get [manifest validator](https://marketplace.firefox.com/developers/validator) pass.
 
+
+Beside the above function, the script also generate the complexity report into public/test/report folder.
+
 ## helper/install.html
 The `helper/install.html` will be copied to dist/ for local install packaged webapp.
 
