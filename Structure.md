@@ -87,7 +87,7 @@ Referenced in `public/js/fallback.js`.
 
 ## /public/test
 
-contain unit test and integration test cases
+contain unit test and integration test cases.
 
 ### /public/test/index.html
 
@@ -97,6 +97,7 @@ We have to manually include files in `/public/test/unit` folder to this file for
 ### /public/test/unit
 
 The place to put unit test cases.
+Use the name convention `public/test/unit/<name>_test.js` correspondent to `public/js/<name>.js`
 
 ### /public/test/integration
 
