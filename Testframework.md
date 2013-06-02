@@ -9,6 +9,7 @@ The ideal Test Driven Development process will be:
 
 You can write plain mockup, stubs...etc,
 or use [sinon](http://sinonjs.org/docs/) to ease those tasks.
+Read `public/test/sinon_test.js` or [slide](http://cjohansen.no/talks/2011/xp-meetup/) for more example usage.
 
 `To be done`
 
