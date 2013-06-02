@@ -1,3 +1,9 @@
+### 0.8, 2013/6
+
+Structure
+* change tests to follow gaia test's _test.js conventions
+
+
 ### 0.7 , 2013/5
 
 Structure
