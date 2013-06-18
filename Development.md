@@ -57,7 +57,7 @@ to start the server.
 
 3. modify manifest.webapp
 
-modify `manifest.webapp` to remove `appcache_path`, and add 'package_path' with full url like `http://<real ip>:8000/package.zip`
+modify `manifest.webapp` to remove `appcache_path`, and add `package_path` with full url like `http://<real ip>:8000/package.zip`
 
 and type `http://<real ip>:8000/install.html` in device browser to install packaged webapp from local server.
 
