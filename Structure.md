@@ -17,7 +17,7 @@ The structure:
          ├── fallback.html
          ├── js 
          │   ├── app_installer.js
-         │   ├── custom.js
+         │   ├── main.js
          │   └── fallback.js
          ├── style
          │   ├── main.css
