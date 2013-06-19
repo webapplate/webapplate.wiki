@@ -2,6 +2,7 @@
 
 Structure
 * change tests to follow gaia test's _test.js conventions
+* fix default template links
 
 * update test vendors: update sinon to 1.7.1
 
