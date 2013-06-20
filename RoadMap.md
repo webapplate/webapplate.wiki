@@ -8,13 +8,12 @@ Welcome to suggest features that help webapp developers.
     * Port Firefox OS Boilerplate to webapplate https://github.com/robnyman/Firefox-OS-Boilerplate-App
     * migrate Firefox OS UI Demos to webapplate
 
-  * server-side blanket test coverage
   * improve updating page with https://github.com/julienw/self-updating-packaged-app
 
   * Generator: provide template by grunt.js
     * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
 
-  * page.js http://visionmedia.github.io/page.js/ for client side route
+  * page.js http://visionmedia.github.io/page.js/ for client side route (?)
 
 # Mid term
 
@@ -47,6 +46,10 @@ Support Chrome app
     * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
 
 # Landed Features
+
+  * cssmin https://npmjs.org/package/grunt-contrib-cssmin  (0.8)
+  * uglify https://npmjs.org/package/grunt-contrib-uglify , minified  (0.8)
+  * server-side blanket test coverage (0.8)
   * server-side mocha test (0.7)
   * support firefox os packaged app https://developer.mozilla.org/en-US/docs/Apps/Packaged_apps (0.6)
   * add guide to upload webapp to Heroku, Appfog, or github page (0.5)
