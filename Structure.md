@@ -21,7 +21,6 @@ The structure:
          │   └── fallback.js
          ├── style
          │   ├── main.css
-         │   ├── custom.css
          │   ├── images
          │   └── icons
          │       ├── favicon.ico
