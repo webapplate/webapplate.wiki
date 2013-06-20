@@ -6,6 +6,8 @@ Structure
 
 * update test vendors: update sinon to 1.7.1
 
+support squash generated js/css by dom manipulator with `grunt static` command
+
 ### 0.7 , 2013/5
 
 Structure
