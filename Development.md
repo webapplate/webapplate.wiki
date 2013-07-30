@@ -45,6 +45,8 @@ Read [[Dynamic]] doc to enable dynamic web development function if you want to m
 
 ## Locally install packaged webapp into real device
 
+follow instructions in `Local host webapp with Node.js` section, then
+
 1. Modify app.js
 
 Edit `app.js`. Change `/public` to `/dist`, then run:
