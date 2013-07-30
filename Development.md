@@ -45,9 +45,9 @@ Read [[Dynamic]] doc to enable dynamic web development function if you want to m
 
 ## Locally install packaged webapp into real device
 
-1. modify app.js
+1. Modify app.js
 
-open `app.js`. Change `/publish` to `/dist`, then run:
+Edit `app.js`. Change `/public` to `/dist`, then run:
 
     $ node app.js
 
@@ -55,13 +55,13 @@ to start the server.
 
 2. You can check your desktop's ip address via `ifconfig` or `ipconfig`(windows) command
 
-3. modify manifest.webapp
+3. Modify manifest.webapp
 
-modify `manifest.webapp` to remove `appcache_path`, and add `package_path` with full url like `http://<real ip>:8000/package.zip`
+Modify `manifest.webapp` to remove `appcache_path`, and add `package_path` with full url like `http://<real ip>:8000/package.zip`
 
 and type `http://<real ip>:8000/install.html` in device browser to install packaged webapp from local server.
 
-4. export packaged webapp
+4. Export packaged webapp
 
 run 
 
