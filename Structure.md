@@ -153,15 +153,15 @@ Beside the above function, the script also generate the complexity report into p
 ## helper/install.html
 The `helper/install.html` will be copied to dist/ for local install packaged webapp.
 
-## component.json (optional)
+## bower.json (optional)
 
-[bower](http://sindresorhus.com/bower-components/) use components.json to manage Javascript libraries.
+[bower](http://sindresorhus.com/bower-components/) use bower.json to manage Javascript libraries.
 
 To manage libraries, config component.json and run
 
     $ bower install
 
-bower will fetch proper libraries to components/ folder, which will be hosted as /public/lib folder.
+bower will fetch proper libraries to bower_components/ folder, which will be hosted as /public/lib folder.
 
 
 ----
