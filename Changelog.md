@@ -1,12 +1,16 @@
-### 0.8, 2013/6
+### 0.8, 2013/8
 
 Structure
 * change tests to follow gaia test's _test.js conventions
 * fix default template links
 
-* update test vendors: update sinon to 1.7.1
+Bower changes
+* register to bower, can use `bower install webapplate` to get webapplate
+* rename `component.json` to `bower.json`
+* setup `.bowerrc` to get libs into `public/vendor` folder
 
-support squash generated js/css by dom manipulator with `grunt static` command
+* update test vendors: update sinon to 1.7.1
+* support squash generated js/css by dom manipulator with `grunt static` command
 
 ### 0.7 , 2013/5
 
