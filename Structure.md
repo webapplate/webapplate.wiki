@@ -117,7 +117,7 @@ The structure:
 
     webapplate /
      ├── Gruntfile.js
-     ├── component.json
+     ├── bower.json
      └── helper
         ├── install.html
 
