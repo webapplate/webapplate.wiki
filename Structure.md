@@ -161,7 +161,8 @@ To manage libraries, config component.json and run
 
     $ bower install
 
-bower will fetch proper libraries to bower_components/ folder, which will be hosted as /public/lib folder.
+bower will fetch proper libraries to `bower_components/` folder.
+You can edit `app.js` to host components as from /public/lib folder.
 
 
 ----
