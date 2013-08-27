@@ -117,6 +117,7 @@ The structure:
 
     webapplate /
      ├── Gruntfile.js
+     ├── .bowerrc
      ├── bower.json
      └── helper
         ├── install.html
@@ -153,7 +154,7 @@ Beside the above function, the script also generate the complexity report into p
 ## helper/install.html
 The `helper/install.html` will be copied to dist/ for local install packaged webapp.
 
-## bower.json (optional)
+## bower.json / .bowerrc (optional)
 
 [bower](http://sindresorhus.com/bower-components/) use bower.json to manage Javascript libraries.
 
@@ -161,8 +162,7 @@ To manage libraries, config component.json and run
 
     $ bower install
 
-bower will fetch proper libraries to `bower_components/` folder.
-You can edit `app.js` to host components as from /public/lib folder.
+bower will fetch proper libraries to `public/vendor` folder.
 
 
 ----
