@@ -1,3 +1,7 @@
+### 0.9 2013/10
+
+* support chrome browser [Add webapp to Homescreen] (https://developers.google.com/chrome/mobile/docs/installtohomescreen)
+
 ### 0.8, 2013/8
 
 Structure
