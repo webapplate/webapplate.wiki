@@ -1,3 +1,7 @@
+## About webapplate 
+* [[ChangeLog]]
+* [[RoadMap]]
+
 ## Documentation
 
 * The webappliate [[Structure]] Explanation
@@ -10,7 +14,3 @@
 * Enable [[Appcache]] support
 * Write unittest and test with [[TestFramework]]
 * Include Webapp Installer
-
-## About webapplate 
-* [[RoadMap]]
-* [[ChangeLog]]
