@@ -1,6 +1,8 @@
-### 0.9 2013/10
+### 0.9 2013/12
 
 * support chrome browser [Add webapp to Homescreen] (https://developers.google.com/chrome/mobile/docs/installtohomescreen)
+* integrate [l20n.js](http://l20n.org/) for `multi-locales` support
+* fix swig template support
 
 ### 0.8, 2013/8
 
