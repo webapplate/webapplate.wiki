@@ -13,11 +13,13 @@ The structure:
      └── public
          ├── index.html
          ├── manifest.webapp 
+         ├── manifest.json
          ├── manifest.appcache
          ├── fallback.html
          ├── js 
          │   ├── app_installer.js
          │   ├── main.js
+         │   ├── background.js
          │   └── fallback.js
          ├── style
          │   ├── main.css
@@ -60,16 +62,24 @@ Referenced in `public/index.html`. check [[Syntax]] for detail.
 
 Referenced in `public/index.html`. check [[Syntax]] for detail.
 
-### /public/manifest.webapp (WebApp support)
+### /public/manifest.webapp (Firefox WebApp support)
 
 Webapp definition file that currently supported from Firefox, Firefox Mobile for Android, and Firefox OS [https://developer.mozilla.org/en-US/docs/Apps/Manifest](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
 
 You can use [manifest validator](https://marketplace.firefox.com/developers/validator) to check if the syntax is valid.
 
+### /public/manifest.json (Chrome Apps support)
+
+Manifest definition file that currently supported from Chrome Desktop. [http://developer.chrome.com/apps/manifest.html](http://developer.chrome.com/apps/manifest.html)
+
 ### /public/js/app_installer.js (WebApp support)
 
 Referenced in `public/index.html`.
 The file is a script to detect if is this webapp is installed. And will pop a dialog if the webapp is not installed yet.
+
+### /public/js/background.js (Chrome Apps support)
+
+The file is a script to specify the initial window size of Chrome Apps.
 
 ### /public/manifest.appcache (Offline support)
 
