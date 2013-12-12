@@ -125,7 +125,7 @@ l20n.js library
 
 ### /public/locale/manifest.json
 
-define how to organize locale files
+define how to organize locale files [https://github.com/l20n/l20n.js/blob/master/docs/html.md](https://github.com/l20n/l20n.js/blob/master/docs/html.md)
 
 ### /public/locale/locale.{lang}.l20n
 
