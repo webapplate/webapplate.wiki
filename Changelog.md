@@ -1,10 +1,12 @@
 ### 1.0 (on progress)
 
 * support generate jsdoc with `grunt docs` command
+* show page after localized
 
 ### 0.9 2013/12
 
 * support chrome browser [Add webapp to Homescreen] (https://developers.google.com/chrome/mobile/docs/installtohomescreen)
+* apple webapp compatible
 * integrate [l20n.js](http://l20n.org/) for `multi-locales` support
 * fix swig template support
 
