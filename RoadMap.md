@@ -11,18 +11,17 @@ Welcome to suggest features that help webapp developers.
   * improve updating page with https://github.com/julienw/self-updating-packaged-app
 
   * Generator: provide template by grunt.js
-    * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap
+    * template for easily start with Firefox OS UI Building Block, JQuery Mobile, Bootstrap..
 
   * page.js http://visionmedia.github.io/page.js/ for client side route (?)
 
 # Mid term
 
-Support Mozilla projects
+Provide more client side helpers
   * webpayment integration, refer to https://github.com/Jaxo/fxosstub , https://developer.mozilla.org/en-US/docs/Web/Apps/Publishing/In-app_payments?redirectlocale=en-US&redirectslug=Apps%2FPublishing%2FIn-app_payments
   * persona integration
   * open badge integration
-
-  * (?) add grunt.js task to move bower package into public/lib folder
+  * Google Wallet digital goods
 
  * add grunt.js task to validate works
    * js - contrib-jshint, jslint, jsvalidate, jshint, linter
@@ -32,8 +31,6 @@ Support Mozilla projects
 
  * to optimize performance
    * htmlmin https://npmjs.org/package/grunt-contrib-htmlmin
-   * cssmin https://npmjs.org/package/grunt-contrib-cssmin
-   * uglify https://npmjs.org/package/grunt-contrib-uglify , minified
 
 # Long term
 
@@ -41,12 +38,13 @@ Support Mozilla projects
 
 Support Chrome app
   * support chrome webapp https://developers.google.com/chrome/apps/docs/developers_guide
-  * support chrome packaged app http://developer.chrome.com/apps/about_apps.html
   * support chrome app and ios app installer
     * better app install script refer to https://github.com/JayCanuck/enyo-2-components/blob/master/webappinstaller/WebAppInstaller.js
 
 # Landed Features
 
+  * support chrome packaged app http://developer.chrome.com/apps/about_apps.html (0.9)
+  * add grunt.js task to move bower package into public/vendor folder (0.8)
   * cssmin https://npmjs.org/package/grunt-contrib-cssmin  (0.8)
   * uglify https://npmjs.org/package/grunt-contrib-uglify , minified  (0.8)
   * server-side blanket test coverage (0.8)
