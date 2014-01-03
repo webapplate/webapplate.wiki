@@ -1,7 +1,8 @@
-### 1.0 (on progress)
+### 1.0 2013/1
 
 * support generate jsdoc with `grunt docs` command
 * show page after localized
+* wrap install helper to avoid global var pollution
 
 ### 0.9 2013/12
 
