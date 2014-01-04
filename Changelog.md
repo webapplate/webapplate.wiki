@@ -1,18 +1,33 @@
 ### 1.0 2013/1
 
+Enhance JS code quality 
 * support generate jsdoc with `grunt docs` command
 * support jslint syntax check with `grunt docs` command
-* show page after localized
 * wrap js to avoid global var pollution
+* fix jslint errors
+
+Update test vendor libraries:
+* mocha: 1.16.2
+* chai: 1.8.1 
+* sinon: 1.7.3
+* blanket: 1.1.5
 
 Documents
 * improve README statements and usage guide.
 
+Multiple Locale
+* show page after localized
+
 ### 0.9 2013/12
 
+Chrome App support
 * support chrome browser [Add webapp to Homescreen] (https://developers.google.com/chrome/mobile/docs/installtohomescreen)
 * apple webapp compatible
+
+Multiple Locale
 * integrate [l20n.js](http://l20n.org/) for `multi-locales` support
+
+Fix
 * fix swig template support
 
 Documents
@@ -29,6 +44,7 @@ Bower changes
 * rename `component.json` to `bower.json`
 * setup `.bowerrc` to get libs into `public/vendor` folder
 
+Misc
 * update test vendors: update sinon to 1.7.1
 * support squash generated js/css by dom manipulator with `grunt static` command
 
