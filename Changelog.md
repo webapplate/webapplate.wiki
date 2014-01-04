@@ -7,7 +7,7 @@ Enhance JS code quality
 * fix jslint errors
 
 Update test vendor libraries:
-* mocha: 1.16.2
+* mocha: 1.15.1
 * chai: 1.8.1 
 * sinon: 1.7.3
 * blanket: 1.1.5
