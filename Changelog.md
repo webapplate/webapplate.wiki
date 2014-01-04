@@ -1,8 +1,12 @@
 ### 1.0 2013/1
 
 * support generate jsdoc with `grunt docs` command
+* support jslint syntax check with `grunt docs` command
 * show page after localized
-* wrap install helper to avoid global var pollution
+* wrap js to avoid global var pollution
+
+Documents
+* improve README statements and usage guide.
 
 ### 0.9 2013/12
 
