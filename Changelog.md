@@ -15,6 +15,9 @@ Documents
 * integrate [l20n.js](http://l20n.org/) for `multi-locales` support
 * fix swig template support
 
+Documents
+* update [[docStructure]] doc to reflect chrome apps and multi locale support
+
 ### 0.8, 2013/8
 
 Structure
