@@ -15,6 +15,10 @@ Update test vendor libraries:
 Documents
 * improve README statements and usage guide.
 
+Restructure Gruntfile
+* auto load tasks
+* add welcome task
+
 Multiple Locale
 * show page after localized
 
