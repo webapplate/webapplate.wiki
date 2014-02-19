@@ -215,6 +215,10 @@ To manage libraries, config component.json and run
 
 bower will fetch proper libraries to `public/vendor` folder.
 
+Currently webapplte will default fetch following projects:
+
+* localForage: Offline storage, improved. http://mozilla.github.io/localForage/
+* Building-Blocks: Firefox OS style Mobile UI. https://github.com/buildingfirefoxos/Building-Blocks/ 
 
 ----
 
