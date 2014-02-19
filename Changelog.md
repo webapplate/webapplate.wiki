@@ -1,6 +1,13 @@
-### 1.0 2013/1
+### 1.1 2014/2
 
-Enhance JS code quality 
+Battery Included:
+* Include localForage and building-blocks as default bower pacakge
+
+* auto time grunt for visual build report
+
+### 1.0 2014/1
+
+Enhance JS code quality: 
 * support generate jsdoc with `grunt docs` command
 * support jslint syntax check with `grunt docs` command
 * wrap js to avoid global var pollution
