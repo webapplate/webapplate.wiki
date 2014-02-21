@@ -94,6 +94,9 @@ Manifest definition file that currently supported from Chrome Desktop. [http://d
 
 The file is a script to specify the initial window size of Chrome Apps.
 
+The difference and common part between chrome app and Firefox webapp could be referred to
+https://developer.mozilla.org/en-US/Apps/Developing/Porting_Chrome_apps_to_open_web_apps
+
 ----
 
 ## Offline support
