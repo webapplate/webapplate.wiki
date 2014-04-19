@@ -10,7 +10,7 @@ Fix:
 * lint fix
 
 Project maintainance:
-* add static report badge
+* add [static report badge via codeclimate](https://codeclimate.com/github/gasolin/webapplate)
 * remove node 0.8 support and test in travis
 
 ### 1.0 2014/1
