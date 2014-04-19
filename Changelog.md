@@ -1,9 +1,17 @@
-### 1.1 2014/2
+### 1.1 2014/4
 
 Battery Included:
 * Include localForage and building-blocks as default bower pacakge
-
 * auto time grunt for visual build report
+* add post data support for server
+
+Fix:
+* use specific package version
+* lint fix
+
+Project maintainance:
+* add static report badge
+* remove node 0.8 support and test in travis
 
 ### 1.0 2014/1
 
