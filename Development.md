@@ -30,7 +30,7 @@ You can install webapp via URL as well. First you have to follow these steps to 
 
 3. To start the server, run
 
-        $ node app.js
+        $ node server.js
 
 Now you can open browser and see the web page at http://localhost:8000/. 
 
@@ -47,11 +47,11 @@ Read [[Dynamic]] doc to enable dynamic web development function if you want to m
 
 follow instructions in `Local host webapp with Node.js` section, then
 
-1. Modify app.js
+1. Modify server.js
 
-Edit `app.js`. Change `/public` to `/dist`, then run:
+Edit `server.js`. Change `/public` to `/dist`, then run:
 
-    $ node app.js
+    $ node server.js
 
 to start the server.
 
