@@ -231,20 +231,20 @@ Currently webapplte will default fetch following projects:
 The structure:
 
     webapplate /
-     ├── app.js
+     ├── server.js
      ├── views
      │   ├── index.html
      │   └── main.html
      ├── package.json
      └── public
 
-## app.js
+## server.js
 
 The server script written by node.js and express, which provide grade 'A' speed web server configuration in [yslow](http://developer.yahoo.com/yslow/) measurement.
 
 Use command :
 
-    node app.js
+    node server.js
 
 to start the server with default port 8000.
 
@@ -254,13 +254,13 @@ browse
 
 will bring you to /index.html
 
-`app.js` also define the controller of server side web pages.
+`server.js` also define the controller of server side web pages.
 
 ## /views
 
 Server side templates are defined here.
 
-Default templates use the Django-like template [swig](http://paularmstrong.github.com/swig) syntax. You can change the template support in `app.js`.
+Default templates use the Django-like template [swig](http://paularmstrong.github.com/swig) syntax. You can change the template support in `server.js`.
 
 ### /views/index.html
 
