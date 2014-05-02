@@ -1,3 +1,17 @@
+### 1.2 2014/5
+
+Change:
+* update express to 4.x
+* rename `app.js` to `server.js`
+
+Grunt script
+* add grunt server command with live watch
+* automatically `bower install` via grunt
+
+Project maintainance:
+* add landing page
+* add module dependency badge
+
 ### 1.1 2014/4
 
 Battery Included:
