@@ -3,14 +3,16 @@
 Change:
 * update express to 4.x
 * rename `app.js` to `server.js`
+* integrate l20n via bower, now need run `bower install` before use webapplate.
 
 Grunt script
-* add grunt server command with live watch
+* add `grunt server` command with live watch
 * automatically `bower install` via grunt
 
 Project maintainance:
 * add landing page
 * add module dependency badge
+* update packages
 
 ### 1.1 2014/4
 
