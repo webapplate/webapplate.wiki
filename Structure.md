@@ -43,7 +43,7 @@ The structure:
 Is used for offline or non-dynamic webapp.
 The default setting will redirect page to `/public/index.html`. Comment the `meta` tag can stop the redirection.
 
-## /public
+## Basic App structure (/public)
 
 The structure follows Firefox OS [gaia webapp file structure](https://github.com/mozilla-b2g/gaia/tree/master/apps).
 
