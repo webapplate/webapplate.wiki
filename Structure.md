@@ -29,9 +29,9 @@ The structure:
          │       ├── icon128.png
          │       └── apple-touch-icon-precomposed.png
          ├── locale
-         │   ├── l20n.min.js
          │   ├── manifest.json
          │   └── locale.{lang}.l20n
+         ├── vendor
          └── test
              ├── index.html
              ├── integration
@@ -122,9 +122,9 @@ Referenced in `public/js/fallback.js`.
 
 contain locale libraries and translation files.
 
-### /public/locale/l20n.min.js
+### /public/vendor/l20n/l20n.min.js
 
-l20n.js library
+l20n.js library. Need run `bower install` first to fetch the library.
 
 ### /public/locale/manifest.json
 
