@@ -22,6 +22,7 @@
 
 4. Copy webapplate into project, use the command to upload your project to OpenShift
 
+    $ git commit -a -m "My change"
     $ git push
 
 Done!
