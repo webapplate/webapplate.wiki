@@ -18,11 +18,11 @@
 
 3. create first application via
 
-    $ rhc create-app
+    $ rhc create-app <app name> nodejs-0.10
 
-4. Enter your webapplate project, use the command to upload your project to OpenShift
+4. Copy webapplate into project, use the command to upload your project to OpenShift
 
-    $ rhc update <your project name>
+    $ git push
 
 Done!
 
