@@ -5,6 +5,9 @@
 
 To hosted web in service provider, You don't need to change any settings before deploy your website.
 
+Basically you could hosting your webapplate project with any host provider with node support. Here's [a list of hosting providers](https://github.com/joyent/node/wiki/node-hosting
+). We also test some providers and provide instructions below.
+
 ## 1.1 Host by appfog
 
 Read [[AppfogDeployment]] for detail.
