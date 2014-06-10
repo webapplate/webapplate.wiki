@@ -13,7 +13,11 @@ Read [[AppfogDeployment]] for detail.
 
 Read [[HerokuDeployment]] for detail.
 
-## 1.3 Enable dynamic web page support
+## 1.3 Host by OpenShift
+
+Read [[OpenShiftDeployment]] for detail.
+
+## 1.4 Enable dynamic web page support
 
 If you need dynamic web page support, you can follow the guide to enable the [[Dynamic]] page capability with [express](http://expressjs.com/).
 
