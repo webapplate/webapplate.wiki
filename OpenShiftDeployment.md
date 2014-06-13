@@ -9,21 +9,23 @@
 ### deploy your project
 
 1. install OpenShift tool:
-
+```
     $ sudo gem install rhc
-
+```
 2. login appfog with rhc. You need enter your email address and OpenShift password here
-
+```
     $ rhc setup
-
+```
 3. create first application via
-
+```
     $ rhc create-app <app name> nodejs-0.10
-
+```
 4. Copy webapplate into project, use the command to upload your project to OpenShift
 
+```
     $ git commit -a -m "My change"
     $ git push
+```
 
 Done!
 
