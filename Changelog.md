@@ -1,3 +1,18 @@
+### 1.3 2014/6
+
+Change:
+* use jshint instead of gjslint
+* add `grunt karma` auto unit test
+
+server side support
+* add server 404/500 handler
+* add openshift hosting support
+
+Project maintainance:
+* change landing page
+* add WHY section to explain the purpose of webapplate project
+* update packages
+
 ### 1.2 2014/5
 
 Change:
