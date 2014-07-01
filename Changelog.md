@@ -1,3 +1,8 @@
+### 1.4 2014/7
+
+Web component support
+* add `<app-main>` sample with polymer
+
 ### 1.3 2014/6
 
 Change:
