@@ -3,6 +3,8 @@
 Change:
 * use jshint instead of gjslint
 * add `grunt karma` auto unit test
+* simplify bower.json
+* remove localforge, buildingblock dependency (will use web component in the future)
 
 server side support
 * add server 404/500 handler
@@ -12,6 +14,7 @@ Project maintainance:
 * change landing page
 * add WHY section to explain the purpose of webapplate project
 * update packages
+* add devDependencies badge
 
 ### 1.2 2014/5
 
