@@ -8,7 +8,7 @@ Change:
 
 server side support
 * add server 404/500 handler
-* add openshift hosting support
+* add [openshift](https://www.openshift.com/) hosting support
 
 Project maintainance:
 * change landing page
