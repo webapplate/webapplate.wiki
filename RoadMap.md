@@ -15,7 +15,9 @@ Welcome to suggest features that help webapp developers.
  * Provide more client side helpers
    * webpayment integration, refer to https://github.com/Jaxo/fxosstub , https://developer.mozilla.org/en-US/docs/Web/Apps/Publishing/In-app_payments?redirectlocale=en-US&redirectslug=Apps%2FPublishing%2FIn-app_payments
    * open badge integration
-   * Google Wallet digital goods
+   * payment integration
+   ** Google Wallet digital goods
+   ** paypal http://minicartjs.com/
 
  * add grunt.js task to validate works
    * css - contrib-csslint
