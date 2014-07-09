@@ -3,6 +3,10 @@
 Web component support
 * add `<app-main>` sample with polymer
 
+Project maintainance:
+* Run travis tests in parellel
+* add node 0.11 support (with test)
+
 ### 1.3 2014/6
 
 Change:
