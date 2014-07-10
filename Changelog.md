@@ -1,5 +1,8 @@
 ### 1.4 2014/7
 
+webapp enhancement
+* add `f2c` (firefox to chrome), `c2f` grunt command to copy firefox webapp manifest to chrome webapp json and vice versa
+
 Web component support
 * add `<app-main>` sample with polymer
 
