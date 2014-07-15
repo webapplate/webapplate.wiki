@@ -1,3 +1,5 @@
+### 1.5 2014/8
+
 ### 1.4 2014/7
 
 webapp enhancement
@@ -6,11 +8,13 @@ webapp enhancement
 Web component support
 * add `<app-main>` sample with polymer
 
+Change:
+* remove `grunt-bower-task` dependency and adopt [stackoverflow](http://stackoverflow.com/questions/14166591/automate-npm-and-bower-install-with-grunt) tip.
+* fix jshint:client exclude list, use same settings(.jshintrc and .jshintignore) as gaia project
+
 Project maintainance:
 * Run travis tests in parallel
 * add node 0.11 support (with travis test passed)
-* remove `grunt-bower-task` dependency and adopt [stackoverflow](http://stackoverflow.com/questions/14166591/automate-npm-and-bower-install-with-grunt) tip.
-* fix jshint:client exclude list, use same settings(.jshintrc and .jshintignore) as gaia project
 * update packages
 
 ### 1.3 2014/6
