@@ -10,6 +10,7 @@ Project maintainance:
 * Run travis tests in parellel
 * add node 0.11 support (with test)
 * remove `grunt-bower-task` dependency and adopt [stackoverflow](http://stackoverflow.com/questions/14166591/automate-npm-and-bower-install-with-grunt) tip.
+* fix jshint:client exclude list, use same settings(.jshintrc and .jshintignore) as gaia project
 * update packages
 
 ### 1.3 2014/6
