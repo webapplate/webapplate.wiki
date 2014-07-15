@@ -42,7 +42,7 @@ Grunt script
 * automatically `bower install` via grunt
 
 Project maintainance:
-* add landing page
+* add [landing page](http://gasolin.github.io/webapplate/)
 * add module dependency badge
 * update packages
 
