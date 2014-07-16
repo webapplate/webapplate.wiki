@@ -1,7 +1,10 @@
 ### 1.5 2014/8
 
 lint improvement
-* add jscs support
+* add jscs support, with jsdoc format
+
+Project maintainance:
+* update project files to pass jscs style check
 
 ### 1.4 2014/7
 
