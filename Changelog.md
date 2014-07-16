@@ -1,5 +1,8 @@
 ### 1.5 2014/8
 
+lint improvement
+* add jscs support
+
 ### 1.4 2014/7
 
 webapp enhancement
