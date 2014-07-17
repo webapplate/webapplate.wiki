@@ -59,8 +59,11 @@ Referenced in `public/index.html`. check [[Syntax]] for detail.
 Referenced in `public/index.html`. check [[Syntax]] for detail.
 
 ----
+2. WebApp support
 
-## Firefox WebApp support
+Currently support Firefox WebApp and Chrome App
+
+## 2.1 Firefox WebApp support
 
 The structure:
 
@@ -93,7 +96,7 @@ If you are designing packaged app but want to test it on real device without USB
 
 ----
 
-## Chrome Apps support
+## 2.2 Chrome Apps support
 
 The structure:
 
@@ -119,7 +122,7 @@ https://developer.mozilla.org/en-US/Apps/Developing/Porting_Chrome_apps_to_open_
 
 ----
 
-## Offline support
+# 3. Offline support
 
 The structure:
 
@@ -146,7 +149,7 @@ Referenced in `public/js/fallback.js`.
 
 ----
 
-## Multiple Language Support Framework
+# 4. Multiple Language Support Framework
 
 ## /public/locale
 
@@ -166,7 +169,7 @@ locale files
 
 ----
 
-## Test Framework
+# 5. Test Framework
 
 The structure:
 
@@ -207,7 +210,7 @@ Include 3rd-party browser test utilities.
 
 ----
 
-## Quality and Style check (Lint)
+# 6. Quality and Style check (Lint)
 
 The structure:
 
@@ -245,7 +248,7 @@ The `excludeFiles` property pre-defined some external file folders that should n
 
 ----
 
-# 2. Help tools
+# 7. Help tools
 
 You can ignore help tools. But they are useful and save your time.
 
@@ -308,7 +311,7 @@ Currently webapplte will default fetch following projects:
 
 ----
 
-# 3. Dynamic webapp (Server-side) support
+# 8. Dynamic webapp (Server-side) support
 
 
 The structure:
