@@ -2,6 +2,8 @@
 
 lint improvement
 * add jscs support, with jsdoc format
+* add sloc (line of code) support
+* Use `grunt docs` will generate `jsdoc` and `plato` result in `docs/` folder
 
 Project maintainance:
 * update project files to pass jscs style check
