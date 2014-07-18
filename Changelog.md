@@ -7,6 +7,7 @@ lint improvement
 
 Project maintainance:
 * update project files to pass jscs style check
+* project **migrate to https://github.com/webapplate/webapplate domain**
 
 ### 1.4 2014/7
 
