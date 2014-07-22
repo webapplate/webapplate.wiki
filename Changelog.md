@@ -1,12 +1,13 @@
 ### 1.5 2014/8
 
 lint improvement
-* add jscs support, with jsdoc format
-* add sloc (line of code) support
+* add jscs support #40 , with jsdoc format #58
+* add sloc (line of code) support #56
 * Use `grunt docs` will generate `jsdoc` and `plato` result in `docs/` folder
+* add jsonlint support #62 
 
 change:
-* use app manifest directly for l20n
+* use app manifest directly for l20n #65
 
 Project maintainance:
 * update project files to pass jscs style check
@@ -18,7 +19,7 @@ webapp enhancement
 * add `f2c` (firefox to chrome), `c2f` grunt command to copy firefox webapp manifest to chrome webapp json and vice versa
 
 Web component support
-* add `<app-main>` sample with polymer
+* add `<app-main>` sample with polymer #54
 
 Change:
 * remove `grunt-bower-task` dependency and adopt [stackoverflow](http://stackoverflow.com/questions/14166591/automate-npm-and-bower-install-with-grunt) tip.
