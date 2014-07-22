@@ -5,6 +5,9 @@ lint improvement
 * add sloc (line of code) support
 * Use `grunt docs` will generate `jsdoc` and `plato` result in `docs/` folder
 
+change:
+* use app manifest directly for l20n
+
 Project maintainance:
 * update project files to pass jscs style check
 * project **migrate to https://github.com/webapplate/webapplate domain**
