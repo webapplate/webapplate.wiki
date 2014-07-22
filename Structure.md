@@ -151,21 +151,33 @@ Referenced in `public/js/fallback.js`.
 
 # 4. Multiple Language Support Framework
 
+The structure:
+
+    webapplate /
+     └── public
+         ├── index.html
+         ├── manifest.webapp
+         ├── locales
+         │   └── locales.xx.l10n
+         └── vendor
+             └── l20n/l20n.min.js
+
 ## /public/locale
 
-contain locale libraries and translation files.
+contain locale translation files.
+
+### /public/locales/locales.{lang}.l20n
+
+locale files
+
+### /public/manifest.webapp
+
+define how to organize locale files in app manifest format [https://github.com/l20n/l20n.js/blob/master/docs/html.md](https://github.com/l20n/l20n.js/blob/master/docs/html.md)
+the manifest is referenced by `index.html`.
 
 ### /public/vendor/l20n/l20n.min.js
 
 l20n.js library. Need run `bower install` first to fetch the library.
-
-### /public/locale/manifest.json
-
-define how to organize locale files [https://github.com/l20n/l20n.js/blob/master/docs/html.md](https://github.com/l20n/l20n.js/blob/master/docs/html.md)
-
-### /public/locale/locale.{lang}.l20n
-
-locale files
 
 ----
 
