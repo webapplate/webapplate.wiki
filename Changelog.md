@@ -7,7 +7,7 @@ lint improvement
 * add jsonlint support #62
 
 change:
-* use app manifest directly for l20n #65
+* use app manifest directly for l20n #65 (reverted cause not compatible with chrome app)
 * rename default web component `main` to `app-main`
 
 Project maintainance:
