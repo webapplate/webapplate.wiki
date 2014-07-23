@@ -4,10 +4,11 @@ lint improvement
 * add jscs support #40 , with jsdoc format #58
 * add sloc (line of code) support #56
 * Use `grunt docs` will generate `jsdoc` and `plato` result in `docs/` folder
-* add jsonlint support #62 
+* add jsonlint support #62
 
 change:
 * use app manifest directly for l20n #65
+* rename default web component `main` to `app-main`
 
 Project maintainance:
 * update project files to pass jscs style check
