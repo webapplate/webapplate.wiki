@@ -6,6 +6,9 @@ lint improvement
 * Use `grunt docs` will generate `jsdoc` and `plato` result in `docs/` folder
 * add jsonlint support #62
 
+github page deployment
+* add `grunt gh-pages` command to deploy `dist/` to github page #66 
+
 change:
 * use app manifest directly for l20n #65 (reverted cause not compatible with chrome app)
 * rename default web component `main` to `app-main`
