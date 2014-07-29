@@ -1,4 +1,8 @@
-### 1.5 2014/8
+### 1.6 2014/8
+
+
+
+### 1.5 2014/7/29
 
 lint improvement
 * add jscs support #40 , with jsdoc format #58
