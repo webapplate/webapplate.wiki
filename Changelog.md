@@ -1,6 +1,8 @@
 ### 1.6 2014/8
 
-
+change:
+* add `usemin` support and remove `dom munger` #67
+* add separate optimization task, now both `grunt static` and `grunt pack` get optimized #67
 
 ### 1.5 2014/7/29
 
