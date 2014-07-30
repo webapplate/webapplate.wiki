@@ -1,8 +1,14 @@
 ### 1.6 2014/8
 
+deploy improvement
+* `grunt pack` also get optimized #67
+* add htmlmin in optimization flow #67
+
 change:
-* add `usemin` support and remove `dom munger` #67
-* add separate optimization task, now both `grunt static` and `grunt pack` get optimized #67
+* `grunt pack` will generate result to `pack/` folder. #67
+* add `usemin` support instead of `dom munger` #67 
+* add separate `optimize` task for reuse, now both `grunt static` and `grunt pack` get optimized #67 
+
 
 ### 1.5 2014/7/29
 
