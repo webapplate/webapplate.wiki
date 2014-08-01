@@ -5,6 +5,7 @@ deploy improvement
 * add htmlmin in optimization flow #67
 
 change:
+* migrate landing page and [Introduction Slide](http://webapplate.github.io/slide.html) to `webapplate.github.io`
 * `grunt pack` will generate result to `pack/` folder. #67
 * add `usemin` support instead of `dom munger` #67 
 * add separate `optimize` task for reuse, now both `grunt static` and `grunt pack` get optimized #67 
@@ -42,6 +43,7 @@ Change:
 * fix jshint:client exclude list, use same settings(.jshintrc and .jshintignore) as gaia project
 
 Project maintainance:
+* create [Introduction Slide](http://webapplate.github.io/slide.html) in landing page
 * Run travis tests in parallel
 * add node 0.11 support (with travis test passed)
 * update packages
@@ -59,7 +61,7 @@ server side support
 * add [openshift](https://www.openshift.com/) hosting support
 
 Project maintainance:
-* change landing page
+* update landing page
 * add WHY section to explain the purpose of webapplate project
 * update packages
 * add devDependencies badge
