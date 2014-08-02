@@ -8,17 +8,17 @@ To hosted web in service provider, You don't need to change any settings before 
 Basically you could hosting your webapplate project with any host provider with node support. Here's [a list of hosting providers](https://github.com/joyent/node/wiki/node-hosting
 ). We also test some providers and provide instructions below.
 
-## 1.1 Host by appfog
+## 1.1 Host by OpenShift
 
-Read [[AppfogDeployment]] for detail.
+Read [[OpenShiftDeployment]] for detail.
 
 ## 1.2 Host by Heroku
 
 Read [[HerokuDeployment]] for detail.
 
-## 1.3 Host by OpenShift
+## 1.3 Host by appfog
 
-Read [[OpenShiftDeployment]] for detail.
+Read [[AppfogDeployment]] for detail.
 
 ## 1.4 Enable dynamic web page support
 
