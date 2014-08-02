@@ -2,6 +2,23 @@ Note that Github is mainly used for opensource project. thus your website code i
 
 Github page hosting reference is here [https://help.github.com/articles/user-organization-and-project-pages](https://help.github.com/articles/user-organization-and-project-pages)
 
+### Short cut
+
+From 1.5 webapplate support `grunt gh-pages` command.
+
+So you could run
+
+```
+$ grunt static
+$ grunt gh-pages
+```
+
+To generate the optimized static web pages and deploy to github page.
+
+
+The below is the manual instructions.
+Check `deploy your project` section if you don't know how to change from webapplte to your project git repo.
+
 ### Setup a new project
 
 1. Go to [http://github.com](http://github.com) and register an account.
@@ -22,8 +39,10 @@ ex:
 
 2. branch a gh-page branch
 
+```
     $ git branch gh-page
     $ git checkout gh-page
+```
 
 3. Edit your webapp here and commit your change
 
