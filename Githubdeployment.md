@@ -4,7 +4,7 @@ Github page hosting reference is here [https://help.github.com/articles/user-org
 
 ### Short cut
 
-From 1.5 webapplate support `grunt gh-pages` command.
+From `1.5` webapplate support `grunt gh-pages` command.
 
 So you could run
 
