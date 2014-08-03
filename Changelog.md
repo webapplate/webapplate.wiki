@@ -6,6 +6,8 @@ Deploy improvement
 
 Dynamic Server improvement
 * add `route/` folder for routes
+* apply jshint/jscs style check to more server code
+* add sloc for server code
 
 change:
 * migrate landing page and [Introduction Slide](http://webapplate.github.io/slide.html) to `webapplate.github.io`
