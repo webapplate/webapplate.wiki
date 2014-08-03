@@ -1,8 +1,11 @@
 ### 1.6 2014/8
 
-deploy improvement
+Deploy improvement
 * `grunt pack` also get optimized #67
 * add htmlmin in optimization flow #67
+
+Dynamic Server improvement
+* add `route/` folder for routes
 
 change:
 * migrate landing page and [Introduction Slide](http://webapplate.github.io/slide.html) to `webapplate.github.io`
