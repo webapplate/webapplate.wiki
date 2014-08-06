@@ -63,7 +63,7 @@ Run command
 
     $ grunt pack
 
-to run auto test, generate appcache file, and packed the packaged app in `pack/` folder. You'll get `manifest.webapp` and `package.zip` file.
+to run auto test, generate appcache file, and packed the packaged app in `dist/` folder. You'll get `manifest.webapp` and `package.zip` file.
 
 You can upload `package.zip` file to [Firefox Marketplace](https://marketplace.firefox.com/).
 
