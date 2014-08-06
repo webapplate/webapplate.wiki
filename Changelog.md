@@ -15,7 +15,7 @@ change:
 * migrate landing page and [Introduction Slide](http://webapplate.github.io/slide.html) to `webapplate.github.io` (was webapplate.github.io/webapplate)
 * add separate `optimize` task for reuse, now both `grunt static` and `grunt pack` get optimized #67 
 * add `usemin` support instead of `dom munger` #67 
-
+* turning path to variables `<%= config.src %>`
 
 ### 1.5 2014/7/29
 
