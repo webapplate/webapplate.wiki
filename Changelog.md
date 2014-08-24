@@ -1,9 +1,12 @@
 ### 1.6 2014/8
 
+* Add git pre-commit hook lint check for jshint, jscs, jsonlint, sloc
+* Add normalize-css for css cleanup
+
 Deploy improvement
 * `grunt pack` also get optimized #67
 * add htmlmin in optimization flow #67
-* add web component optimization (via vulcanize) in optimization flow #60 
+* add web component optimization (via vulcanize) in optional optimization flow #60 
 * add `build` stage before `dist/` #60 
 
 Dynamic Server improvement
@@ -12,10 +15,15 @@ Dynamic Server improvement
 * add `sloc` for server code
 
 change:
-* migrate landing page and [Introduction Slide](http://webapplate.github.io/slide.html) to `webapplate.github.io` (was webapplate.github.io/webapplate)
 * add separate `optimize` task for reuse, now both `grunt static` and `grunt pack` get optimized #67 
+* add separate `lint` task for reuse.
 * add `usemin` support instead of `dom munger` #67 
 * turning path to variables `<%= config.src %>`
+* remove `plato` dependence to less depend on Java
+
+Project maintainance:
+* update packages
+* migrate landing page and [Introduction Slide](http://webapplate.github.io/slide.html) to `webapplate.github.io` (was webapplate.github.io/webapplate)
 
 ### 1.5 2014/7/29
 
@@ -35,6 +43,7 @@ change:
 Project maintainance:
 * update project files to pass jscs style check
 * project **migrate to https://github.com/webapplate/webapplate domain**
+* update packages
 
 ### 1.4 2014/7
 
