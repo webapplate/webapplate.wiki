@@ -1,3 +1,7 @@
+### 1.7 2014/9
+
+* use load-grunt-configs to separate grunt configs to `config/`
+
 ### 1.6 2014/8
 
 * Add git pre-commit hook lint check for jshint, jscs, jsonlint, sloc
