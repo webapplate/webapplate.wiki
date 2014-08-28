@@ -269,20 +269,16 @@ The structure:
 
     webapplate /
      ├── Gruntfile.js
+     ├── config / 
+     ├── tasks / 
      ├── .bowerrc
      ├── bower.json
      └── helper
-        ├── install.html
+        └── install.html
 
 ## Gruntfile.js
 
-Currently Gruntfile has client-side test and appcache support. You can run tasks and define the rule to generate appcache here.
-
-You can refer the appcache generator syntax from [Grunt Manifest] (https://npmjs.org/package/grunt-manifest)
-
-To autotest and generate appcache, run
-
-    $ grunt
+Currently Gruntfile handles all webapplate build process. You can define custom plugin in `tasks/` and define the rule in `config/`.
 
 The test result will be reported on console and the `manifest.appcache` will be generated at `public/manifest.appcache`
 
@@ -299,9 +295,6 @@ To export packaged webapp, run
 You could learn [Packaged App](https://developer.mozilla.org/en-US/docs/Web/Apps/Packaged_apps) in MDN for detail.
 
 You should remove the `appcache_path` in `manifest.webapp` to get [manifest validator](https://marketplace.firefox.com/developers/validator) pass.
-
-
-Beside the above function, the script also generate the complexity report into public/test/report folder.
 
 ## helper/install.html
 The `helper/install.html` will be copied to dist/ for local install packaged webapp.
