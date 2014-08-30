@@ -2,6 +2,10 @@
 
 * use `load-grunt-configs` to define the grunt configuration by task type in `tasks/configs/`
 
+Project maintainance:
+
+* update packages
+
 ### 1.6 2014/8
 
 * Add git pre-commit hook lint check for jshint, jscs, jsonlint, sloc
