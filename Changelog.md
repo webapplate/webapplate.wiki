@@ -1,6 +1,6 @@
 ### 1.7 2014/9
 
-* use load-grunt-configs to separate grunt configs to `tasks/configs/`
+* use `load-grunt-configs` to define the grunt configuration by task type in `tasks/configs/`
 
 ### 1.6 2014/8
 
