@@ -1,6 +1,6 @@
 ### 1.7 2014/9
 
-* use load-grunt-configs to separate grunt configs to `config/`
+* use load-grunt-configs to separate grunt configs to `tasks/configs/`
 
 ### 1.6 2014/8
 
