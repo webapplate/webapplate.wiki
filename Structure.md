@@ -269,8 +269,8 @@ The structure:
 
     webapplate /
      ├── Gruntfile.js
-     ├── config / 
      ├── tasks / 
+     │  └── config /
      ├── .bowerrc
      ├── bower.json
      └── helper
@@ -278,7 +278,7 @@ The structure:
 
 ## Gruntfile.js
 
-Currently Gruntfile handles all webapplate build process. You can define custom plugin in `tasks/` and define the rule in `config/`.
+Currently Gruntfile handles all webapplate build process. You can define custom plugin in `tasks/` and define the rule in `tasks/config/`.
 
 The test result will be reported on console and the `manifest.appcache` will be generated at `public/manifest.appcache`
 
