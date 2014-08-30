@@ -270,7 +270,7 @@ The structure:
     webapplate /
      ├── Gruntfile.js
      ├── tasks / 
-     │  └── config /
+     │  └── configs /
      ├── .bowerrc
      ├── bower.json
      └── helper
