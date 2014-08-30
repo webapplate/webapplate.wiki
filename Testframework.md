@@ -73,7 +73,9 @@ or
 To do the auto server-side unit test.
 
 # Complexity report
-
+```
+NOTE: this section is deprecated
+```
 Once you run grunt script, the [complexity report](http://jscomplexity.org/complexity) will be generated into `public/test/report` folder.
 
 The complexity report includes [lines of code](http://en.wikipedia.org/wiki/Source_lines_of_code), [cyclomatic complexity](http://en.wikipedia.org/wiki/Cyclomatic_complexity), [Halstead complexity measures](http://en.wikipedia.org/wiki/Halstead_complexity_measures) and [the maintainability index](http://www.virtualmachinery.com/sidebar4.htm). 
