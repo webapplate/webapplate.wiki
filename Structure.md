@@ -278,7 +278,7 @@ The structure:
 
 ## Gruntfile.js
 
-Currently Gruntfile handles all webapplate build process. You can define custom plugin in `tasks/` and define the rule in `tasks/config/`.
+Currently Gruntfile handles all webapplate build process. You can define custom plugin in `tasks/` and define the configuration by task type in `tasks/configs/`.
 
 The test result will be reported on console and the `manifest.appcache` will be generated at `public/manifest.appcache`
 
