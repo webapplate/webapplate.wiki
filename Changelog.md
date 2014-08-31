@@ -1,6 +1,7 @@
 ### 1.7 2014/9
 
 * use `load-grunt-configs` to define the grunt configuration by task type in `tasks/configs/`
+* new `grunt github` task to generate static files and upload to gh-pages
 
 Project maintainance:
 
