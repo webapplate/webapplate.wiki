@@ -6,6 +6,7 @@
 Project maintainance:
 
 * update packages
+* server lint fix
 
 ### 1.6 2014/8
 
