@@ -2,7 +2,10 @@
 
 * use `load-grunt-configs` to define the grunt configuration by task type in `tasks/configs/`
 * new `grunt github` task to generate static files and upload to gh-pages
-* add css lint support #73 
+* add css lint support #73
+* update sinon to 1.10.3
+* update chai to 1.9.1
+* update mocha to 1.21.4
 
 Project maintainance:
 
