@@ -1,3 +1,14 @@
+### 1.8 2014/9
+
+* not copy web component in `grunt pack`, since packaged app does not support web component yet
+* Change apple-icon to 60x60 to align [new spec](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
+* link 60x60 icon in manifest
+
+
+Project maintainance:
+
+* update packages
+
 ### 1.7 2014/9
 
 * use `load-grunt-configs` to define the grunt configuration by task type in `tasks/configs/`
