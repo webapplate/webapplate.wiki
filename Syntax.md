@@ -41,7 +41,7 @@ You can link to the icon from the header of your website, which allows you to cu
 
     <link rel="apple-touch-icon-precomposed" href="/public/apple-touch-icon-precomposed.png" /> 
 
-serve a 57x57 png will let Android and iOS device have nice looking bookmark of your site.
+serve a 60x60 png will let Firefox OS, Android and iOS device have nice looking bookmark of your site.
 
      <link rel="apple-touch-icon" href="/public/apple-touch-icon-precomposed.png" />  
 
