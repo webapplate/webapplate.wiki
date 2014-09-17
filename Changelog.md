@@ -3,11 +3,14 @@
 * not copy web component in `grunt pack`, since packaged app does not support web component yet
 * Change apple-icon to 60x60 to align [new spec](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
 * link 60x60 icon in manifest
-
+* add hint for lint exclude files
+* add validateJSDoc support in jscs
+* re-enable pass param to configs, now able to access `pkg` in grunt file again
 
 Project maintainance:
 
 * update packages
+* remove jscs-jsdoc since part of it is integrated in jscs
 
 ### 1.7 2014/9
 
