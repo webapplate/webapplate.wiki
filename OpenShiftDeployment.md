@@ -12,7 +12,7 @@
 ```
     $ sudo gem install rhc
 ```
-2. login appfog with rhc. You need enter your email address and OpenShift password here
+2. login OpenShift Online with rhc. You need enter your email address and OpenShift password here
 ```
     $ rhc setup
 ```
@@ -21,7 +21,7 @@
     $ rhc create-app <app name> nodejs-0.10
 ```
 
-And set to production mode to save disk quota.
+This will create a directory <app-name>. 'cd' into this directory and set to production mode to save disk quota.
 
 ```
 rhc env set NPM_CONFIG_PRODUCTION="true"
