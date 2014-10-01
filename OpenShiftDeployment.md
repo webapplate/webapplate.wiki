@@ -21,7 +21,7 @@
     $ rhc create-app <app name> nodejs-0.10
 ```
 
-This will create a directory <app-name>. 'cd' into this directory and set to production mode to save disk quota.
+This will create a directory "app-name". 'cd' into this directory and set to production mode to save disk quota.
 
 ```
 rhc env set NPM_CONFIG_PRODUCTION="true"
