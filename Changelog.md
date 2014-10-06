@@ -1,5 +1,13 @@
 ### 1.8 2014/9
 
+Dynamic Server Improvements:
+
+* update and use web component as default dynamic page ui
+* new `grunt dynamic` task to generate deploy ready web page (not optimized) 
+* not use bodyparser constructor
+* add `dockerfile` support
+
+Misc:
 * not copy web component in `grunt pack`, since packaged app does not support web component yet
 * Change apple-icon to 60x60 to align [new spec](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
 * link 60x60 icon in manifest
