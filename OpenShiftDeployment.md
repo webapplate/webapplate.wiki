@@ -46,7 +46,7 @@ Done!
 
 You can past `http://<domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
-### with `grunt dynamic`
+### Deploy with `grunt dynamic`
 
 From webapplate there's `grunt dynamic` command which will copy essential contents to `dist` folder.
 For openshift we could create a git repository in `dist` folder and upload it to the server.
