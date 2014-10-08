@@ -82,6 +82,12 @@ git remote add origin ssh://[id]@[app name]-[domain name].rhcloud.com/~/git/[app
 ```
 which is shown in `https://openshift.redhat.com/app/console/application/[id]-[doman name]`.
 
+You are able to get id via web UI or via command:
+
+```
+rhc app show [app name] | grep Git
+```
+
 4. add rhc remote access
 
 Edit `.git/config` and add following data in it
