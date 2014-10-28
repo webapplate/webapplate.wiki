@@ -2,7 +2,7 @@
 
 * fix `dockerfile` support and default for production (not fetch dependent npm package)
 * add server /api route
-* add gremlins.js for stress test
+* add [gremlins.js](https://github.com/marmelab/gremlins.js) for stress test
 
 Project maintainance:
 
