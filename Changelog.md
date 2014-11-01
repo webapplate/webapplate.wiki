@@ -1,3 +1,13 @@
+### 2.0 2014/11
+
+Material Design:
+* Replace [Material design with Polymer](https://www.polymer-project.org/docs/elements/material.html) to [Bootstrap material design](http://fezvrasta.github.io/bootstrap-material-design/)
+
+Output Test
+* add `fileExists` check for `static`, `dynamic`, `pack` grunt task
+
+Project maintainance:
+
 ### 1.9 2014/10
 
 * fix `dockerfile` support and default for production (not fetch dependent npm package)
