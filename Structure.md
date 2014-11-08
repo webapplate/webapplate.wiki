@@ -330,6 +330,7 @@ The structure:
 
     webapplate /
      ├── server.js
+     ├── config.js
      ├── views
      │   ├── index.html
      │   └── main.html
@@ -353,6 +354,10 @@ browse
 will bring you to /index.html
 
 `server.js` also define the controller of server side web pages.
+
+## config.js
+
+The central place for server side configurations.
 
 ## /views
 
