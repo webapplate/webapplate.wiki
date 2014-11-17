@@ -1,10 +1,10 @@
 ## Enable dynamic web page development
 
-Look into `app.js`
+Look into `config.js`
 
-1. change `app.use("/".....` to `app.use("/publish".....`, which will move all static resources into `publish` path.
+1. change `isDynamic` property to true.
 
-2. Uncomment `app.get('/',` route. 
+2. run `node server.js` command
 
 Now you can follow [express](http://www.expressjs.com/) documentation to do any dynamic web development.
 
