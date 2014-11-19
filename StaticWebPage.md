@@ -6,6 +6,8 @@ Read [get webapplate](https://github.com/webapplate/webapplate#get-webapplate) t
 
 Read [setup webapplate](https://github.com/webapplate/webapplate#setup) to install essential development tools.
 
+You could change server port or debug stat in `config.js`.
+
 ## Development
 
 Then, you could run `grunt server` command to start the static web server. Open your browser and type `http://localhost:8000` in URL bar, you will see the welcome page.
@@ -23,11 +25,11 @@ The above figure is the same welcome page when you open it on mobile/smaller bro
 You could check the [Material Design Guide](http://www.google.com/design/spec/material-design/introduction.html) here to design a nice-looking and cross device compatible webapp.
 
 Then you could check related file structure and use some of these features on your project:
-* [static webapp related structure](https://github.com/webapplate/webapplate/wiki/Structure#1-static-webapp-client-side-support) 
-* [offline webapp support](https://github.com/webapplate/webapplate/wiki/Structure#3-offline-support)
-* [multiple language support](https://github.com/webapplate/webapplate/wiki/Structure#4-multiple-language-support-framework)
-* [test](https://github.com/webapplate/webapplate/wiki/Structure#5-test-framework)
-* [quality and style check](https://github.com/webapplate/webapplate/wiki/Structure#6-quality-and-style-check-lint)
+* [Static files related structure](https://github.com/webapplate/webapplate/wiki/Structure#1-static-webapp-client-side-support) 
+* [Offline webapp support](https://github.com/webapplate/webapplate/wiki/Structure#3-offline-support)
+* [Multiple language support](https://github.com/webapplate/webapplate/wiki/Structure#4-multiple-language-support-framework)
+* [Test](https://github.com/webapplate/webapplate/wiki/Structure#5-test-framework)
+* [Quality and style check](https://github.com/webapplate/webapplate/wiki/Structure#6-quality-and-style-check-lint)
 
 ## Deployment
 
