@@ -1,4 +1,4 @@
-(currently only Firefox OS and desktop Firefox browser support hosted webapp)
+Hosted webapp has no difference between static/dynamic web pages. But it only add the manifest file to address several app-like features. Currently only Firefox OS and desktop Firefox browser support hosted webapp.
 
 ## Get webapplate
 
