@@ -39,4 +39,4 @@ Read [static hosting](https://github.com/webapplate/webapplate/wiki/Deployment#2
 
 Want to have some dynamic feature? check [[DynamicWebPage]]
 
-Want to deploy your static web app to Firefox OS marketplace? check [[HostedWebapp]], [[PackagedWebapp]], or [[CordovaWebapp]].
+Want to deploy your static web app to App store? check [[HostedWebapp]], [[PackagedWebapp]], or [[CordovaWebapp]].
