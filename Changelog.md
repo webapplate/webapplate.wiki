@@ -1,6 +1,6 @@
 ### 2.0 2014/11
 
-Material Design:
+template with Material Design:
 * Replace [Material design with Polymer](https://www.polymer-project.org/docs/elements/material.html) to [Bootstrap material design](http://fezvrasta.github.io/bootstrap-material-design/)
 
 Server side support:
