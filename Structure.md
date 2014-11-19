@@ -220,6 +220,7 @@ Include 3rd-party browser test utilities.
 
 [karma](https://github.com/karma-runner/karma) configurations. You could change `browsers` property to test your webapp on target browser.
 
+Here is the general [test guide](https://github.com/webapplate/webapplate/wiki/Testframework) with webapplate.
 ----
 
 # 6. Quality and Style check (Lint)
