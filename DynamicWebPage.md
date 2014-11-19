@@ -22,8 +22,16 @@ webapplate pre-integrate the [Django-like template - swig](http://paularmstrong.
 
 The static files are located in `/public` folder and could be accessed via `http://localhost:8000/public` url.
 You could check related file structure and use some of these features on your project:
+* [Dynamic webapp related structure](https://github.com/webapplate/webapplate/wiki/Structure#8-dynamic-webapp-server-side-support)
 * [Static webapp related structure](https://github.com/webapplate/webapplate/wiki/Structure#1-static-webapp-client-side-support) 
-* [Offline webapp support](https://github.com/webapplate/webapplate/wiki/Structure#3-offline-support)
 * [Multiple language support](https://github.com/webapplate/webapplate/wiki/Structure#4-multiple-language-support-framework)
 * [Test](https://github.com/webapplate/webapplate/wiki/Structure#5-test-framework)
 * [Quality and style check](https://github.com/webapplate/webapplate/wiki/Structure#6-quality-and-style-check-lint)
+
+## Deployment
+
+Read [dynamic hosting](https://github.com/webapplate/webapplate/wiki/Deployment#1-dynamic-hosting) for host your dynamic web page.
+
+## More
+
+Want to deploy your dynamic web app to Firefox OS marketplace? check [[HostedWebapp]].
