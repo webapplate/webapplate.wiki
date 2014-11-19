@@ -3,10 +3,27 @@
 Material Design:
 * Replace [Material design with Polymer](https://www.polymer-project.org/docs/elements/material.html) to [Bootstrap material design](http://fezvrasta.github.io/bootstrap-material-design/)
 
+Server side support:
+* add `config.js` for central config
+* integrate dynamic flash message
+* separate route urlconf to urls
+* add isDynamic to config dynamic/static server
+
+Cordova ouput
+* add `grunt cordova` export to www/
+
 Output Test
 * add `fileExists` check for `static`, `dynamic`, `pack` grunt task
 
 Project maintainance:
+
+* update packages
+* add codacy report
+* more restrict jscs lint
+* add overview diagram
+
+Documents
+
 
 ### 1.9 2014/10
 
