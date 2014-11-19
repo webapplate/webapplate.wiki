@@ -18,7 +18,7 @@ To start the server, run
     $ grunt server
     ```
 
-    or call the `server.js` manually.
+or call the `server.js` manually.
 
     ```
     $ node server.js
