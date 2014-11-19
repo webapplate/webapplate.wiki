@@ -1,5 +1,5 @@
 ## Documentation
-* [GettingStart]
+* [[GettingStart]]
 * [[StaticWebPage]] for general web site
 * [[DynamicWebPage]] for server side web site
 * [[HostedWebapp]] for Firefox OS
@@ -11,7 +11,6 @@
 * [[ChangeLog]]
 
 ## MISC
-* [Introduction Slide](http://webapplate.github.io/slide.html)
 * The webappliate [[Structure]] Explanation
 * [[Development]] configurations (setups) for different type of webapp
 * Dynamic and Static webapp [[Deployment]] guides
