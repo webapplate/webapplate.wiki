@@ -82,8 +82,9 @@ The structure:
 
 Webapp definition file that currently supported from Firefox, Firefox Mobile for Android, and Firefox OS [https://developer.mozilla.org/en-US/docs/Apps/Manifest](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
 
-You can use [manifest validator](https://marketplace.firefox.com/developers/validator) to check if the syntax is valid.
+We can use [manifest validator](https://marketplace.firefox.com/developers/validator) to check if the syntax is valid.
 
+We could use command `grunt f2c` to convert from `manifest.webapp` to Chrome compatible `manifest.json` file.
 
 ### /public/js/app_installer.js
 
@@ -112,6 +113,8 @@ The structure:
 ### /public/manifest.json
 
 Manifest definition file that currently supported from Chrome Desktop. [http://developer.chrome.com/apps/manifest.html](http://developer.chrome.com/apps/manifest.html)
+
+We could use command `grunt c2f` to convert from `manifest.json` to Firefox compatible `manifest.webapp` file.
 
 ### /public/js/background.js
 
