@@ -12,6 +12,16 @@ Read [setup webapplate](https://github.com/webapplate/webapplate#setup) to insta
 
 You could run `grunt server` to check current development stat.
 
+Drag `/public/index.html` into browser. Or select `/public/manifest.webapp` in [Firefox WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) or Chrome Extension page.
+
+webapplate enable you to genergate the packaged web app via command:
+
+```
+$ grunt pack
+```
+
+Which will try to optimize the source for faster web app.
+
 **Here are the additional files that turn web page to web app**
 * [Firefox webapp manifest](https://github.com/webapplate/webapplate/wiki/Structure#21-firefox-webapp-support)
 * [Chrome webapp manifest](https://github.com/webapplate/webapplate/wiki/Structure#22-chrome-apps-support)
@@ -23,5 +33,9 @@ Then you could check related file structure and use some of these features on yo
 * [Quality and style check](https://github.com/webapplate/webapplate/wiki/Structure#6-quality-and-style-check-lint)
 
 ## Deployment
+
+To only install required library for production, run
+
+        $ npm install --production
 
 run `grunt pack` to generate packaged webapp. Check [packaged webapp deployment](https://github.com/webapplate/webapplate/wiki/Deployment#3-packaged-webapp) for more detail.
