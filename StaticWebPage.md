@@ -12,7 +12,15 @@ Then, you could run `grunt server` command to start the static web server. Open 
 
 ![Imgur](http://i.imgur.com/xr208XM.png)
 
-The page integrated widely used [Bootstrap](http://getbootstrap.com/) css framework for developing responsive, mobile first projects on the web. The page also applied the [Material Design theme](https://github.com/FezVrasta/bootstrap-material-design) so it fits google app's style very well. You could check the [Material Design Guide](http://www.google.com/design/spec/material-design/introduction.html) here.
+The page integrated widely used [Bootstrap](http://getbootstrap.com/) css framework for developing responsive, mobile first projects on the web.
+
+The page also applied the [Material Design theme for bootstrap](https://github.com/FezVrasta/bootstrap-material-design) so it fits google app's style very well.
+
+![Imgur](http://i.imgur.com/8AGwXCG.png)
+
+The above figure is the same welcome page when you open it on mobile/smaller browser view.
+
+You could check the [Material Design Guide](http://www.google.com/design/spec/material-design/introduction.html) here to design a nice-looking and cross device compatible webapp.
 
 Then you could check related file structure and use some of these features on your project:
 * [static webapp related structure](https://github.com/webapplate/webapplate/wiki/Structure#1-static-webapp-client-side-support) 
