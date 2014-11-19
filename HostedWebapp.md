@@ -14,15 +14,15 @@ You could change server port or debug stat in `config.js`.
 
 To start the server, run
 
-    ```
-    $ grunt server
-    ```
+```
+$ grunt server
+```
 
 or call the `server.js` manually.
 
-    ```
-    $ node server.js
-    ```
+```
+$ node server.js
+```
 
 with `grunt server` command, the browser and server will auto reload when you edit any js file within webapplate so you could preview the result directly.
 
