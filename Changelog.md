@@ -10,7 +10,7 @@ Server side support:
 * add isDynamic to config dynamic/static server
 
 Cordova ouput
-* add `grunt cordova` export to www/
+* add `grunt cordova` to export optimized `www/` for cordova project.
 
 Output Test
 * add `fileExists` check for `static`, `dynamic`, `pack` grunt task
@@ -22,8 +22,13 @@ Project maintainance:
 * more restrict jscs lint
 * add overview diagram
 
-Documents
-
+New wiki documents:
+* [[GettingStart]]
+* [[StaticWebPage]] for general web site
+* [[DynamicWebPage]] for server side web site
+* [[HostedWebapp]] for Firefox OS
+* [[PackagedWebapp]] for Firefox OS and Chrome packaged App
+* [[CordovaWebapp]] for Android and iOS and more
 
 ### 1.9 2014/10
 
