@@ -35,3 +35,6 @@ Read
 * [[HostedWebapp]] for Firefox OS
 * [[PackagedWebapp]] for Firefox OS and Chrome packaged App
 * [[CordovaWebapp]] for Android, iOS, Firefox OS and more
+
+Can't decide yet? Let's start from the simplest: [[StaticWebPage]] for general web site.
+
