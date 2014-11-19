@@ -12,7 +12,33 @@ You could change server port or debug stat in `config.js`.
 
 ## Development
 
-Then, you could run `grunt server` command to start the dynamic web server. Open your browser and type `http://localhost:8000` in URL bar, you will see the welcome page.
+To start the server, run
+
+    ```
+    $ grunt server
+    ```
+
+    or call the `server.js` manually.
+
+    ```
+    $ node server.js
+    ```
+
+with `grunt server` command, the browser and server will auto reload when you edit any js file within webapplate so you could preview the result directly.
+
+To the project, run
+
+```
+$ grunt
+```
+
+For server side web app, or
+
+```
+$ grunt test
+```
+
+For client side web app.
 
 **Here are the additional files that turn web page to web app**
 * [Firefox webapp manifest](https://github.com/webapplate/webapplate/wiki/Structure#21-firefox-webapp-support)
@@ -25,6 +51,12 @@ Then you could check related file structure and use some of these features on yo
 * [Quality and style check](https://github.com/webapplate/webapplate/wiki/Structure#6-quality-and-style-check-lint)
 
 ## Deployment
+
+To only install required library for production, run
+
+```
+$ npm install --production
+```
 
 Read [static hosting](https://github.com/webapplate/webapplate/wiki/Deployment#2-static-hosting) or [dynamic hosting](https://github.com/webapplate/webapplate/wiki/Deployment#1-dynamic-hosting) for host your web app. You could put hosted webapp onto [Marketplace](http://marketplace.firefox.com/) and download via Firefox OS or desktop Firefox browser.
 
