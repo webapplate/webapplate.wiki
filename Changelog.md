@@ -1,3 +1,7 @@
+### 2.0.1 2014/12
+* fix grunt dynamic support
+* update packages
+
 ### 2.0 2014/11
 
 template with Material Design:
