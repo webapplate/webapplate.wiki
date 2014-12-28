@@ -1,3 +1,9 @@
+### 2.1.0 2014/1
+
+* use fixed header by default
+* add `deviceready` comment code for cordova
+* update packages
+
 ### 2.0.1 2014/12
 * fix grunt dynamic support
 * update packages
