@@ -1,4 +1,9 @@
-### 2.1.0 2014/1
+### 2.2.0 2015/2
+
+* add travis test on node 0.11
+* update packages
+
+### 2.1.0 2015/1
 
 * use fixed header by default
 * add `deviceready` comment code for cordova
