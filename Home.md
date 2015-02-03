@@ -1,10 +1,10 @@
 ## Documentation
 * [[GettingStart]]
 * [[StaticWebPage]] for general web site
-* [[DynamicWebPage]] for server side web site
+* [[DynamicWebPage]] for dynamic web site
 * [[HostedWebapp]] for Firefox OS
 * [[PackagedWebapp]] for Firefox OS and Chrome packaged App
-* [[CordovaWebapp]] for Android and iOS and more
+* [[CordovaWebapp]] for Android, iOS and more
 
 
 ## About webapplate 
