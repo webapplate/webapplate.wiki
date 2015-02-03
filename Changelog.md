@@ -4,7 +4,7 @@
 * rename tasks/ to grunt/
 * add travis test on node 0.11
 * update packages
-* add [https://github.com/mozilla/localForage localforage] in bower for client side preference store
+* add [localforage](https://github.com/mozilla/localForage) in bower for client side preference store
 * Update cordova document:
 ** [[CordovaWebapp]]
 ** [[Structure]]
