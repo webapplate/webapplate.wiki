@@ -1,7 +1,13 @@
 ### 2.2.0 2015/2
 
+* add `config.xml` so webapplate become a valid cordova template
+* rename tasks/ to grunt/
 * add travis test on node 0.11
 * update packages
+* add [https://github.com/mozilla/localForage localforage] in bower for client side preference store
+* Update cordova document:
+** [[CordovaWebapp]]
+** [[Structure]]
 
 ### 2.1.0 2015/1
 
