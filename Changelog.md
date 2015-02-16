@@ -1,3 +1,6 @@
+### Unreleased 2015/3
+* integrate 6to5 to enable write with javascript with es6 features.
+
 ### 2.2.0 2015/2
 
 * add `config.xml` so webapplate become a valid cordova template
