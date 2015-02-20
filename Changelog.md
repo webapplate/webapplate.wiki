@@ -1,5 +1,9 @@
 ### Unreleased 2015/3
-* integrate 6to5 to enable write with javascript with es6 features.
+* integrate babel(6to5) to enable write with javascript with es6 features.
+* [jsfiddle playground](http://jsfiddle.net/gasolin/sxjja37j/)
+* [ghapplate](https://github.com/webapplate/ghapplate)
+* ssh support
+* add travis test on node 0.12 and io.js
 
 ### 2.2.0 2015/2
 
