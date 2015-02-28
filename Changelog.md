@@ -1,9 +1,21 @@
-### Unreleased 2015/3
+### 2.3.0 2015/3
+
+feature:
+
 * integrate babel(6to5) to enable write with javascript with es6 features.
+* integrate myth to enable write future proved css.
 * [jsfiddle playground](http://jsfiddle.net/gasolin/sxjja37j/)
 * [ghapplate](https://github.com/webapplate/ghapplate)
 * ssh support
+
+change:
+
+* remove travis test on node 0.11
 * add travis test on node 0.12 and io.js
+
+fix:
+
+* fix jshintrc reference and related js errors
 
 ### 2.2.0 2015/2
 
