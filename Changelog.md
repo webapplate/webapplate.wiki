@@ -2,8 +2,8 @@
 
 feature:
 
-* integrate babel(6to5) to enable write with javascript with es6 features.
-* integrate myth to enable write future proved css.
+* integrate [babel(6to5)](https://github.com/babel/grunt-babel) to enable write with javascript with es6 features.
+* integrate [myth](https://github.com/sindresorhus/grunt-myth) to enable write future proved css.
 * [jsfiddle playground](http://jsfiddle.net/gasolin/sxjja37j/)
 * [ghapplate](https://github.com/webapplate/ghapplate)
 * ssh support
