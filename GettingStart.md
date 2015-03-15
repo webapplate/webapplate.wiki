@@ -8,6 +8,12 @@ In summary, webapplate provide good-to-go template for your new web app project.
 
 Then, you should have the idea of your target usage scenario. Here are some usage scenarios that you could check if it fits your need.
 
+### I can't decide now
+
+Can't decide yet? Let's start from the simplest: [jsfiddle playground](http://jsfiddle.net/gasolin/sxjja37j/). Or you can fork [ghapplate](https://github.com/webapplate/ghapplate) to write web app directly on github! 
+
+Or read [[StaticWebPage]] for general web site.
+
 ### I want user access my webapp as general web site via desktop/mobile browser
 
 Read
@@ -35,8 +41,4 @@ Read
 * [[HostedWebapp]] for Firefox OS
 * [[PackagedWebapp]] for Firefox OS and Chrome packaged App
 * [[CordovaWebapp]] for Android, iOS, Firefox OS and more
-
-### I can't decide now
-
-Can't decide yet? Let's start from the simplest: [[StaticWebPage]] for general web site.
 
