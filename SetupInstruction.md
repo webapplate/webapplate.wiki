@@ -1,3 +1,5 @@
+Note: If you use docker, just check `With docker` section.
+
 1. Install [node.js](http://www.nodejs.org) or [io.js](https://iojs.org/en/index.html)
 
 2. Install useful command-line tools globally:
