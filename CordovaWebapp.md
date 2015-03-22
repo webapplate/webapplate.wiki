@@ -31,3 +31,20 @@ You could config cordova project in `config.xml` file.
 Run `grunt cordova` to generate cordova webapp to `www/` folder.
 
 Once you have `www/` folder, you could run `cordova info` command to check the project information.
+
+## Sign release with Cordova Android
+
+You need [keystore file](http://developer.android.com/tools/publishing/app-signing.html#signapp) for Android production apk. Create an ant.properties file in platforms/android/ with a keystore path and alias name:
+
+```
+key.store=/path/to/keystore/release_key_name.keystore
+key.alias=alias_name
+```
+
+Then run command
+
+```
+$ cordova build android --release
+```
+
+Refer to http://ilee.co.uk/Sign-Releases-with-Cordova-Android/
