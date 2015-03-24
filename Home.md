@@ -1,6 +1,6 @@
 ## Documentation
 * [[GettingStart]]
-* [[SetupInstruction]]
+* [[Setup-Instruction]]
 * [[StaticWebPage]] for general web site
 * [[DynamicWebPage]] for dynamic web site
 * [[HostedWebapp]] for Firefox OS
