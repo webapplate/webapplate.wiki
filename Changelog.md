@@ -1,3 +1,15 @@
+### 2.4.0 Unreleased
+
+feature:
+
+* introduce gulp build tools, now support grunt equivalent `gulp lint` and `gulp githooks` commands
+* add service worker template
+* add `fetch` polyfill
+* README add `used list` section
+
+change
+* update material design to 0.3
+
 ### 2.3.0 2015/3
 
 feature:
@@ -6,7 +18,7 @@ feature:
 * integrate [myth](https://github.com/sindresorhus/grunt-myth) to enable write future proved css.
 * [jsfiddle playground](http://jsfiddle.net/gasolin/sxjja37j/)
 * [ghapplate](https://github.com/webapplate/ghapplate)
-* ssh support
+* server side ssh support
 
 change:
 
