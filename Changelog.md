@@ -14,6 +14,7 @@ Change
 Project maintainance:
 
 * update packages
+* update jsfiddle
 * update README add `used list` section
 
 Foreseeable change:
