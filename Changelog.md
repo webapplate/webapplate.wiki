@@ -9,12 +9,12 @@ Feature:
 * add `fetch` polyfill
 
 Change
-* update material design to 0.3
+* update material design to 0.3 to minify required size
 
 Project maintainance:
 
 * update packages
-* update jsfiddle
+* update [jsfiddle](http://jsfiddle.net/gasolin/sxjja37j/) with protocol indipendent url
 * update README add `used list` section
 
 Foreseeable change:
