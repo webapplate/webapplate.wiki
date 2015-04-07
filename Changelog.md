@@ -1,3 +1,5 @@
+### 2.5.0 In development
+
 ### 2.4.0 2015/4/7
 
 Feature:
@@ -13,6 +15,9 @@ Project maintainance:
 
 * update packages
 * update README add `used list` section
+
+Foreseeable change:
+* appcache and chrome apps support will be deprecated in gulp build. (In 2015, the preferred webby way is service worker + web app manifest(.json), which conflict with current chrome apps format)
 
 ### 2.3.0 2015/3
 
