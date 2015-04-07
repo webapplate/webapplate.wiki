@@ -1,18 +1,22 @@
 ### 2.4.0 Unreleased
 
-feature:
+Feature:
 
-* introduce gulp build tools, now support grunt equivalent `gulp lint` and `gulp githooks` commands
+* introduce gulp build tools, now support grunt equivalent `gulp lint`, `gulp docs` and `gulp githooks` commands
 * add service worker template
 * add `fetch` polyfill
-* README add `used list` section
 
-change
+Change
 * update material design to 0.3
+
+Project maintainance:
+
+* update packages
+* update README add `used list` section
 
 ### 2.3.0 2015/3
 
-feature:
+Feature:
 
 * integrate [babel(6to5)](https://github.com/babel/grunt-babel) to enable write with javascript with es6 features.
 * integrate [myth](https://github.com/sindresorhus/grunt-myth) to enable write future proved css.
@@ -20,12 +24,12 @@ feature:
 * [ghapplate](https://github.com/webapplate/ghapplate)
 * server side ssh support
 
-change:
+Change:
 
 * remove travis test on node 0.11
 * add travis test on node 0.12 and io.js
 
-fix:
+Fix:
 
 * fix jshintrc reference and related js errors
 
@@ -145,7 +149,7 @@ Dynamic Server improvement
 * apply `jshint/jscs` style check to more server code
 * add `sloc` for server code
 
-change:
+Change:
 * add separate `optimize` task for reuse, now both `grunt static` and `grunt pack` get optimized #67 
 * add separate `lint` task for reuse.
 * add `usemin` support instead of `dom munger` #67 
@@ -167,7 +171,7 @@ lint improvement
 github page deployment
 * add `grunt gh-pages` command to deploy `dist/` to github page #66 
 
-change:
+Change:
 * use app manifest directly for l20n #65 (reverted cause not compatible with chrome app)
 * rename default web component `main` to `app-main`
 
