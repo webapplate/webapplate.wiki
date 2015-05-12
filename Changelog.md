@@ -4,19 +4,19 @@
 
 Feature:
 
-* can use webapplate as working cordova template
-* add gulp pack support
-* add gulp static support
-* add jscs-jsdoc support
-* vendor library only copy .woff font
+* can use webapplate as working `cordova` template
+* add `gulp pack` support
+* add `gulp static` support
+* add `jscs-jsdoc` lint support
+* only copy `.woff` font for vendor library
 
 Change
-* update fetch to 1.8.1
+* update `fetch` to 1.8.1
 
 Project maintainance:
 * update packages
-* update dependency badge via gemnasium
-* replace gulp-clean with gulp-rimraf
+* update dependency badge via [https://gemnasium.com/](gemnasium) (which also track bower dependency)
+* replace `gulp-clean` with `gulp-rimraf`
 
 ### 2.4.0 2015/4/7
 
