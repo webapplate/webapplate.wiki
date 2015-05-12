@@ -1,4 +1,22 @@
-### 2.5.0 In development
+### 2.6.0 In development
+
+### 2.5.0 
+
+Feature:
+
+* can use webapplate as working cordova template
+* add gulp pack support
+* add gulp static support
+* add jscs-jsdoc support
+* vendor library only copy .woff font
+
+Change
+* update fetch to 1.8.1
+
+Project maintainance:
+* update packages
+* update dependency badge via gemnasium
+* replace gulp-clean with gulp-rimraf
 
 ### 2.4.0 2015/4/7
 
