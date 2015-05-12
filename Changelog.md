@@ -15,7 +15,7 @@ Change
 
 Project maintainance:
 * update packages
-* update dependency badge via [https://gemnasium.com/](gemnasium) (which also track bower dependency)
+* update dependency badge via [gemnasium](https://gemnasium.com/) (which also track bower dependency)
 * replace `gulp-clean` with `gulp-rimraf`
 
 ### 2.4.0 2015/4/7
