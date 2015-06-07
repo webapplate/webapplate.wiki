@@ -12,7 +12,7 @@ You could change server port or debug stat in `config.js`.
 
 ## Development
 
-Then, you could run `grunt server` command to start the dynamic web server. Open your browser and type `http://localhost:8000` in URL bar, you will see the welcome page.
+Then, you could run `node server.js` command to start the dynamic web server. Open your browser and type `http://localhost:8000` in URL bar, you will see the welcome page.
 
 ![Imgur](http://i.imgur.com/omcQSNg.png)
 
