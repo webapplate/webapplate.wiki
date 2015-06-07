@@ -4,13 +4,13 @@ Github page hosting reference is here [https://help.github.com/articles/user-org
 
 ### Short cut
 
-From `1.5` webapplate support `grunt gh-pages` command.
+From `1.5` webapplate support `gulp github` command.
 
 So you could run
 
 ```
-$ grunt static
-$ grunt gh-pages
+$ gulp static
+$ gulp github
 ```
 
 To generate the optimized static web pages and deploy to github page.
