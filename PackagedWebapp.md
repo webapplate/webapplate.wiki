@@ -10,14 +10,14 @@ Read [setup webapplate](https://github.com/webapplate/webapplate#setup) to insta
 
 ## Development
 
-You could run `grunt server` to check current development stat.
+You could run `node server.js` to check current development stat.
 
 Drag `/public/index.html` into browser. Or select `/public/manifest.webapp` in [Firefox WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) or Chrome Extension page.
 
 webapplate enable you to genergate the packaged web app via command:
 
 ```
-$ grunt pack
+$ gulp pack
 ```
 
 Which will try to optimize the source for faster web app.
