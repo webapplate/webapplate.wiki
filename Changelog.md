@@ -7,6 +7,7 @@ Feature:
 Change:
 
 * remove grunt support
+* use plain jsodc instead of gulp-jsdoc
 
 Project maintainance:
 * update packages
