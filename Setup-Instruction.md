@@ -5,7 +5,7 @@ Note: If you use docker, just check `With docker` section.
 2. Install useful command-line tools globally:
 
     ```
-    $ npm install -g grunt-cli bower karma
+    $ npm install -g bower karma
     ```
 
    To fetch dependent packages, enter the webapplate folder and run
@@ -17,7 +17,7 @@ Note: If you use docker, just check `With docker` section.
    To bind the git pre-commit code style check, run command:
 
     ```
-    $ grunt githooks
+    $ gulp githooks
     ```
     
    Now you are all set. The above instructions only need to be executed once.
@@ -25,7 +25,7 @@ Note: If you use docker, just check `With docker` section.
 3. While you are editing code, run command:
 
     ```
-    $ grunt karma
+    $ gulp test
     ```
 
    To automaticly monitor and trigger all test when you change the code.
