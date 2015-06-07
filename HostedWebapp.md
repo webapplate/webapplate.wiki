@@ -15,30 +15,16 @@ You could change server port or debug stat in `config.js`.
 To start the server, run
 
 ```
-$ grunt server
-```
-
-or call the `server.js` manually.
-
-```
 $ node server.js
 ```
 
-with `grunt server` command, the browser and server will auto reload when you edit any js file within webapplate so you could preview the result directly.
+the browser and server will auto reload when you edit any js file within webapplate so you could preview the result directly.
 
-To the project, run
-
-```
-$ grunt
-```
-
-For server side web app, or
+You can run tests via command
 
 ```
-$ grunt test
+$ gulp test
 ```
-
-For client side web app.
 
 **Here are the additional files that turn web page to web app**
 * [Firefox webapp manifest](https://github.com/webapplate/webapplate/wiki/Structure#21-firefox-webapp-support)
