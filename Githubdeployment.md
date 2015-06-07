@@ -9,7 +9,6 @@ From `1.5` webapplate support `gulp github` command.
 So you could run
 
 ```
-$ gulp static
 $ gulp github
 ```
 
