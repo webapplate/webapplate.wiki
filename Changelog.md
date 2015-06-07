@@ -1,4 +1,16 @@
-### 2.6.0 In development
+### 3.0.0 In development
+
+Feature:
+* use eslint instead of jshint and jscs linter
+* add `gulp github` support to deploy to github
+
+Change:
+
+* remove grunt support
+
+Project maintainance:
+* update packages
+* update documents
 
 ### 2.5.0 2015/5/12
 
@@ -10,7 +22,7 @@ Feature:
 * add `jscs-jsdoc` lint support
 * only copy `.woff` font for vendor library
 
-Change
+Change:
 * update `fetch` to 1.8.1
 
 Project maintainance:
