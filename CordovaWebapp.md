@@ -10,14 +10,14 @@ Read [setup webapplate](https://github.com/webapplate/webapplate#setup) to insta
 
 ## Development
 
-Follow [cordova guide](http://cordova.apache.org/docs/en/4.0.0/guide_platforms_android_index.md.html#Android%20Platform%20Guide) to add target platform to the project.
+Follow [cordova guide](http://cordova.apache.org/docs/en/5.0.0/guide_platforms_android_index.md.html#Android%20Platform%20Guide) to add target platform to the project.
 
 ex: to add android as cordova support platform, run command
 ```
 $ cordova platform add android
 ````
 
-You could run `grunt server` to check current development stat.
+You could run `node server.js` to check current development stat.
 
 Then you could check related file structure and use some of these features on your project:
 * [Static webapp related structure](https://github.com/webapplate/webapplate/wiki/Structure#1-static-webapp-client-side-support) 
@@ -28,7 +28,7 @@ Then you could check related file structure and use some of these features on yo
 ## Deployment
 
 You could config cordova project in `config.xml` file.
-Run `grunt cordova` to generate cordova webapp to `www/` folder.
+Run `gulp cordova` to generate cordova webapp to `www/` folder.
 
 Once you have `www/` folder, you could run `cordova info` command to check the project information.
 
