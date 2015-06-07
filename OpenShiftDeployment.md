@@ -46,15 +46,15 @@ Done!
 
 You can past `http://<domain>/public/manifest.webapp` to [Firefox Marketplace](https://marketplace.firefox.com/).
 
-### Deploy with `grunt dynamic`
+### Deploy with `gulp dynamic`
 
-From webapplate there's `grunt dynamic` command which will copy essential contents to `dist` folder.
+From webapplate there's `gulp dynamic` command which will copy essential contents to `dist` folder.
 For openshift we could create a git repository in `dist` folder and upload it to the server.
 
 1. run command
 
 ```
-grunt dynamic
+gulp dynamic
 ```
 
 which will copy server.js, package.json, public/, views/, routes/ into `dist` folder.
