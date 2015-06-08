@@ -67,6 +67,6 @@ and type `http://<real ip>:8000/install.html` in device browser to install packa
 
 run 
 
-    $ grunt pack
+    $ gulp pack
 
 to generate packaged webapp(package.zip), `manifest.webapp`, and `install.html` to `dist/` folder.
