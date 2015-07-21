@@ -12,6 +12,7 @@ Change:
 Project maintainance:
 * update packages
 * update documents
+* update to new karma test syntax
 
 ### 2.5.0 2015/5/12
 
