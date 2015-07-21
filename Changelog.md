@@ -1,6 +1,11 @@
 ### 3.0.0 In development
 
 Feature:
+
+
+### 3.0.0 Alpha 1 2015/7/21
+
+Feature:
 * use eslint instead of jshint and jscs linter
 * add `gulp github` support to deploy to github
 
