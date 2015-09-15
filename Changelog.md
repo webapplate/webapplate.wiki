@@ -1,4 +1,6 @@
-### 3.0.0 In development
+### 3.1 In development
+
+### 3.0.0 9/16
 
 Feature:
 
