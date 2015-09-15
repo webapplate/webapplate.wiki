@@ -2,6 +2,13 @@
 
 Feature:
 
+* upgrade to l20n 3.0
+* use predefined eslint google style config
+* add node 4.0.0 test on travis
+
+Project maintainance:
+* update packages
+* update documents
 
 ### 3.0.0 Alpha 1 2015/7/21
 
