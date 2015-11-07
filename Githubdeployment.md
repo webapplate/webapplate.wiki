@@ -9,7 +9,7 @@ From `1.5` webapplate support `gulp github` command.
 So you could run
 
 ```
-$ gulp github
+$ npm run github
 ```
 
 To generate the optimized static web pages and deploy to github page.
