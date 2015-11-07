@@ -30,7 +30,9 @@ You can install webapp via URL as well. First you have to follow these steps to 
 
 3. To start the server, run
 
-        $ node server.js
+        $ npm start
+
+(which is the alias of `node server.js`)
 
 Now you can open browser and see the web page at http://localhost:8000/. 
 
@@ -51,7 +53,7 @@ follow instructions in `Local host webapp with Node.js` section, then
 
 Edit `server.js`. Change `/public` to `/dist`, then run:
 
-    $ node server.js
+    $ npm start
 
 to start the server.
 
@@ -67,6 +69,6 @@ and type `http://<real ip>:8000/install.html` in device browser to install packa
 
 run 
 
-    $ gulp pack
+    $ npm run pack
 
 to generate packaged webapp(package.zip), `manifest.webapp`, and `install.html` to `dist/` folder.
