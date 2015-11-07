@@ -15,7 +15,7 @@ You could change server port or debug stat in `config.js`.
 To start the server, run
 
 ```
-$ node server.js
+$ npm start
 ```
 
 the browser and server will auto reload when you edit any js file within webapplate so you could preview the result directly.
@@ -23,7 +23,7 @@ the browser and server will auto reload when you edit any js file within webappl
 You can run tests via command
 
 ```
-$ gulp test
+$ npm test
 ```
 
 **Here are the additional files that turn web page to web app**
