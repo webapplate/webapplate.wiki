@@ -1,4 +1,9 @@
-### 4.0.0 In development
+### 3.2.0 In development
+
+Feature:
+* run with babel 6 with es2015 & stage 2 (draft) polyfills
+* pipe with npm commands
+* update documents
 
 ### 3.1.0 2015/11/7
 
