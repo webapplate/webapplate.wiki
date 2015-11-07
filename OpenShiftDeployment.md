@@ -54,7 +54,7 @@ For openshift we could create a git repository in `dist` folder and upload it to
 1. run command
 
 ```
-gulp dynamic
+npm run dynamic
 ```
 
 which will copy server.js, package.json, public/, views/, routes/ into `dist` folder.
