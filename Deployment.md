@@ -35,7 +35,7 @@ Besides packaged app, you can use any server to host static pages for webapplate
 
 You can run command
 
-    $ gulp static
+    $ npm run static
 
 to generate a static website in `dist/` folder. Then you could publish it anywhere.
 
@@ -61,7 +61,7 @@ Read [[GithubDeployment]] for detail.
 
 Run command 
 
-    $ gulp pack
+    $ npm run pack
 
 to run auto test, generate appcache file, and packed the packaged app in `dist/` folder. You'll get `manifest.webapp` and `package.zip` file.
 
