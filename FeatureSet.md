@@ -6,10 +6,10 @@
 
 3. Dynamic Server-side support based on [express](http://www.expressjs.com): Provide `grade A` speed web server/client configuration in [yslow](http://developer.yahoo.com/yslow/) measurement.
 
-4. Support `offline appcache` and `packaged webapp` generator via [grunt.js](https://github.com/gunta/grunt-manifest) that make `offline webapp` support easier.
+4. Support `offline appcache` and `packaged webapp` generator via gulp.js that make `offline webapp` support easier.
 
 5. Support client side localization for webapp via [l20n](https://github.com/l20n/l20n.js/blob/master/docs/html.md)
 
-6. Per commit style checking for js, css, json via [jshint](http://www.jshint.com/), [jscs](https://github.com/mdevils/node-jscs), [csslint](https://github.com/stubbornella/csslint), [jsonlint](https://www.npmjs.org/package/grunt-jsonlint).
+6. Per commit style checking for js, css, json via eshint, [csslint](https://github.com/stubbornella/csslint), jsonlint.
 
 7. Integrate unittest with browser via [karma](http://karma-runner.github.io/0.12/index.html) test runner and [mocha](http://visionmedia.github.io/mocha/) JS test framework
