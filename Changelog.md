@@ -1,4 +1,14 @@
-### 3.1 In development
+### 4.0.0 In development
+
+### 3.1.0 2015/11/7
+
+Feature:
+* add babel polyfill in karma test
+* use document.js instead of jsdoc
+
+Project maintainance:
+* upgrade to l20n 3.4
+* add node 4.2 LTS test on travis, remove node 0.10 test
 
 ### 3.0.0 2015/9/16
 
