@@ -1,3 +1,5 @@
+** this feature is deprecated **
+
 Appcache is useful tools
 
 Read
