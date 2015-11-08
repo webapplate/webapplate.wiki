@@ -1,8 +1,14 @@
-### 3.2.0 In development
+### 3.3.0 In development
+
+### 3.2.0 2015/11/8
 
 Feature:
 * run with babel 6 with es2015 & stage 2 (draft) polyfills
+* use postcss + postcss-cssnext instead of cssnext 
 * pipe with npm commands
+* support editorconfig
+
+Project maintainance:
 * update documents
 
 ### 3.1.0 2015/11/7
