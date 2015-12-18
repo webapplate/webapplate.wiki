@@ -1,5 +1,16 @@
 ### 3.3.0 In development
 
+Feature:
+* update libaries in jsfiddle to same webapplate version
+* use helmet for better server security
+
+Change:
+* update gulp-useref with gulp-if
+* replace css-minify to nano
+
+Project maintainance:
+* update packages
+
 ### 3.2.0 2015/11/8
 
 Feature:
@@ -40,7 +51,6 @@ Feature:
 * add `gulp github` support to deploy to github
 
 Change:
-
 * remove grunt support
 * use plain jsodc instead of gulp-jsdoc
 
