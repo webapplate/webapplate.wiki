@@ -1,4 +1,7 @@
-### 3.3.0 In development
+### 3.4.0 In development
+
+
+### 3.3.0 2015/12/29
 
 Feature:
 * update libaries in jsfiddle to same webapplate version
